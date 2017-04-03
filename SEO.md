@@ -7,4 +7,6 @@ Search Engine Optimization
 * [SSL](https://www.reddit.com/r/hackitmac/wiki/web#wiki_security)
 * If your website works well on mobile
 * Site maps, robots.txt
+* Register on [Google Webmasters](https://blog.kissmetrics.com/beginners-guide-to-google-webmaster-tools/)
+* Register on Bing (default iOS search engine)
 * [Structured Text Cards](https://yoast.com/google-webmaster-tools-search-appearance/): customize the types of information you highlight, such as calories of recipes, time to read, etc.

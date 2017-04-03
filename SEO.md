@@ -9,4 +9,4 @@ Search Engine Optimization
 * Site maps, robots.txt
 * Register on [Google Webmasters](https://blog.kissmetrics.com/beginners-guide-to-google-webmaster-tools/)
 * Register on Bing (default iOS search engine)
-* [Structured Text Cards](https://yoast.com/google-webmaster-tools-search-appearance/): customize the types of information you highlight, such as calories of recipes, time to read, etc.
+* [Structured Data](https://yoast.com/google-webmaster-tools-search-appearance/): customize the types of information you highlight, such as calories of recipes, time to read, etc.

@@ -3,4 +3,6 @@ For basic use, it is sufficient to simply include the [CDN link](https://develop
 ## CLI
 
 * **Installation**: `sudo npm install -g @angular/cli`
-* `ng serve`
+* `ng serve`:
+    * compiles assets
+    * Simulates app locally

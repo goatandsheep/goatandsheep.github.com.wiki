@@ -1,8 +1,9 @@
-For basic use, it is sufficient to simply include the [CDN link](https://developers.google.com/speed/libraries/#angularjs).
+Start [here](https://angularclass.github.io/angular2-webpack-starter/)
 
 ## CLI
 
 * **Installation**: `sudo npm install -g @angular/cli`
 * `ng serve`:
-    * compiles assets
     * Simulates app locally
+* `ng build`:
+    * creates `dist` folder

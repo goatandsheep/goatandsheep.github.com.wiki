@@ -1,6 +1,7 @@
 Start learning [here](https://angularclass.github.io/angular2-webpack-starter/)
 
 * [routes](https://blog.thoughtram.io/angular/2016/06/14/routing-in-angular-2-revisited.html)
+* **[Services](https://angular.io/docs/ts/latest/tutorial/toh-pt4.html)**: changing attributes of components dynamically
 
 ## CLI
 

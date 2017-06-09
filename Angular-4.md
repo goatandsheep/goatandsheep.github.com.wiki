@@ -11,3 +11,7 @@ Start learning [here](https://angularclass.github.io/angular2-webpack-starter/)
     * `--open`: opens the simulation in your default browser
 * `ng build`:
     * creates `dist` folder
+
+## Tips
+
+* put your non-`AppComponent` classes above `@Component()`

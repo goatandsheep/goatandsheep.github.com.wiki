@@ -39,3 +39,5 @@ Putting square brackets around an attribute name, to the left of the equal sign 
 > transforms displayed values within a template
 
 **Syntax**: `{{ value | pipe }}`
+
+Similar to filters from AngularJS, but no `orderBy` nor `filter`

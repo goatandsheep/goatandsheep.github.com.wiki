@@ -26,16 +26,16 @@ Putting square brackets around an attribute name, to the left of the equal sign 
 
 `@Input() property:`
 
-## Modules
+## Module
 
-> NgModules consolidate components, directives, services, and pipes into cohesive blocks of functionality, each focused on a feature area, application business domain, workflow, or common collection of utilities.
+> consolidates components, directives, services, and pipes into cohesive blocks of functionality, each focused on a feature area, application business domain, workflow, or common collection of utilities.
 
-### Declarations
+### Declaration
 
 > the declarations array contains a list of application components, pipes, and directives that belong to the module. A component must be declared in a module before other components can reference it
 
-## Pipes
+## Pipe
 
-> pipes transform displayed values within a template
+> transforms displayed values within a template
 
 **Syntax**: `{{ value | pipe }}`

@@ -1,9 +1,5 @@
 This is also known as **AngularJS**
 
-## Closures
-
-- when you assign a variable to another, you're generally just making a copy of the value, but when you assign a variable to the same object, it copies the reference to the value, not just the value.
-
 ## Modules
 
 - Can only be compiled after the library has been loaded, so 

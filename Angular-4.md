@@ -36,7 +36,7 @@ Putting square brackets around an attribute name, to the left of the equal sign 
 
 ### @Injectable
 
-> A service
+> A decorator that allows you to inject services
 
 ## Pipe
 

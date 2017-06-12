@@ -33,3 +33,9 @@ Putting square brackets around an attribute name, to the left of the equal sign 
 ### Declarations
 
 > the declarations array contains a list of application components, pipes, and directives that belong to the module. A component must be declared in a module before other components can reference it
+
+## Pipes
+
+> pipes transform displayed values within a template
+
+**Syntax**: `{{ value | pipe }}`

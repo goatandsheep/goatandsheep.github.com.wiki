@@ -18,6 +18,10 @@ load(1,2);
 
 - `promise.resolve(<Promise or value or function>)`
 
+## Closures
+
+- when you assign a variable to another, you're generally just making a copy of the value, but when you assign a variable to the same object, it copies the reference to the value, not just the value.
+
 **Locality**: 
 
 - `let`: private

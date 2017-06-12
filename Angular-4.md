@@ -41,3 +41,7 @@ Putting square brackets around an attribute name, to the left of the equal sign 
 **Syntax**: `{{ value | pipe }}`
 
 Similar to filters from AngularJS, but no `orderBy` nor `filter`
+
+## Services
+
+> coming soon

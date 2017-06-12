@@ -66,14 +66,3 @@ app.controller('<name>', function($scope, <name>) {
     $scope.<newName?> = <name>.<func1>(<inputs>);
 });
 ```
-
-
-
-## Promises
-
-- `promise.resolve(<Promise or value or function>)`
-
-**Locality**: 
-
-- `let`: private
-- `var`: public

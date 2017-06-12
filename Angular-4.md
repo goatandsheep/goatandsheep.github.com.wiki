@@ -34,6 +34,10 @@ Putting square brackets around an attribute name, to the left of the equal sign 
 
 `@Input() property:`
 
+### @Injectable
+
+> A service
+
 ## Pipe
 
 > transforms displayed values within a template

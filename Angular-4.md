@@ -19,3 +19,9 @@ Start learning [here](https://angularclass.github.io/angular2-webpack-starter/)
 ## Components
 
 Putting square brackets around an attribute name, to the left of the equal sign (=), makes it the target of a property binding expression. You must declare a target binding property to be an input property. Otherwise, Angular rejects the binding and throws an error.
+
+@Input
+
+> A class property
+
+`@Input() property:`

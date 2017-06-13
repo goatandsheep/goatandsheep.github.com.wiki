@@ -1,4 +1,4 @@
-This is also known as **AngularJS**
+This is also known as **Angular 1**
 
 ## Modules
 

@@ -5,9 +5,15 @@
 
 ## Branching
 
-### Move to new branch
+### Switch to existing branch
 
-Create and switch to new branch: `git checkout -b <branch_name>`
+1. Commit & Push / Clean working directory. It's better to branch before you start making changes. I'm not sure about how to do it if you want to push a local commit to a new branch.
+2. Update and switch to working directory to match branch: `git checkout <existing-branch>`
+
+### Switch to new branch
+
+1. Commit & Push / Clean working directory. It's better to branch before you start making changes. I'm not sure about how to do it if you want to push a local commit to a new branch.
+2. Create and switch to new branch: `git checkout -b <branch_name>`
 
 ### Deleting a branch
 

@@ -48,7 +48,7 @@ OR
   - `.get(<url>)`: promise
     - `.then(function(response){response.data})`
 
-## Custom
+### Custom
 
 ```javascript
 // create service
@@ -62,3 +62,9 @@ app.controller('<name>', function($scope, <name>) {
     $scope.<newName?> = <name>.<func1>(<inputs>);
 });
 ```
+
+* **Suggestion**: favour *factories* over *services* to make the transition to Angular easier
+
+## Factories
+
+> Services that return objects

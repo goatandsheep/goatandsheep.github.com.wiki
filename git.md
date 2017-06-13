@@ -7,8 +7,7 @@
 
 ### Move to new branch
 
-1. Create new branch: `git branch <branch_name>`
-2. Move to branch: `git checkout <branch_name>`
+Create and switch to new branch: `git checkout -b <branch_name>`
 
 ### Deleting a branch
 

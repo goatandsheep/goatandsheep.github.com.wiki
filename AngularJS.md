@@ -40,6 +40,9 @@ OR
 
 ## Services
 
+* **Suggestion**: favour *factories* over *services* to make the transition to Angular easier
+* ES6 prefers *services*
+
 ### Built-in
 
 - `$location`: think `window.location`
@@ -62,8 +65,6 @@ app.controller('<name>', function($scope, <name>) {
     $scope.<newName?> = <name>.<func1>(<inputs>);
 });
 ```
-
-* **Suggestion**: favour *factories* over *services* to make the transition to Angular easier
 
 ## Factories
 

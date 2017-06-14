@@ -28,3 +28,13 @@
 1. Clean your local workspace
 2. Push forced deletion to `remote`: `git push origin -D <branch_name>` (`git push origin --delete --force <branch_name>`)
 3. `git branch -D <branch_name>`
+
+### Merging Changes from another branch
+
+#### Keep your changes
+
+`git merge -X ours branchB`
+
+#### Update your code with new changes
+
+`git merge -X theirs branchB`

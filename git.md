@@ -1,3 +1,11 @@
+## Cloning
+
+`git clone https://github.com/angular/angular-phonecat.git`
+
+**Light-cloning**: Choose the size of your clone with `--depth=<number of commits>`
+
+`git clone --depth=5 https://github.com/angular/angular-phonecat.git`
+
 ## Cleaning your local workspace
 
 1. `git reset --hard`

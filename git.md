@@ -22,6 +22,7 @@
 
 1. Commit & Push / Clean working directory. It's better to branch before you start making changes. I'm not sure about how to do it if you want to push a local commit to a new branch.
 2. Create and switch to new branch: `git checkout -b <branch_name>`
+3. Push branch to server: `git push --set-upstream origin <branch_name>`
 
 ### Deleting a branch
 

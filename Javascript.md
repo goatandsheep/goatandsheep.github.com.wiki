@@ -20,9 +20,27 @@ load(1,2);
 
 ## Closures
 
-- when you assign a variable to another, you're generally just making a copy of the value, but when you assign a variable to the same object, it copies the reference to the value, not just the value.
+### Memory Location
 
-**Locality**: 
+When you assign a variable to another, you're generally just making a copy of the value, but when you assign a variable to the same object, it copies the reference to the value, not just the value.
+
+That means you cannot do:
+
+```javascript
+const solid.rock = "foo"
+solid.rock = "bar" 
+```
+
+but you **can** do:
+
+```javascript
+const solid = {
+rock = "foo"
+}
+solid.rock = "bar"
+```
+
+### Locality
 
 - `let`: private
 - `var`: public

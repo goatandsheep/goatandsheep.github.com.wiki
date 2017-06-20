@@ -26,3 +26,10 @@ load(1,2);
 
 - `let`: private
 - `var`: public
+
+## Arrow Functions
+
+```javascript
+(inputVars) => valueReturned // generic
+var answer = (a,b) => a * b // example returns a * b
+```

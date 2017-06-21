@@ -51,3 +51,14 @@ solid.rock = "bar"
 (inputVars) => valueReturned // generic
 var answer = (a,b) => a * b // example returns a * b
 ```
+
+## for-loop
+
+Use `let` in your for-loops:
+
+```javascript
+for (let i = 0; i < nums.length; i++)
+{
+console.log(i)
+}
+```

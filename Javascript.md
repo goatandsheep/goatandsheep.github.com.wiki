@@ -40,7 +40,7 @@ rock = "foo"
 solid.rock = "bar"
 ```
 
-It is better to check if the value of an attribute is `undefined` rather than `hasOwnProperty` because the object may use the property for something if it is not a dynamic object.
+Take caution when checking `hasOwnProperty` vs `attribute === undefined` because the object may define the property and leave it empty if it is not a dynamic object.
 
 ### Locality
 

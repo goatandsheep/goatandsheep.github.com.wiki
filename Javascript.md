@@ -40,6 +40,8 @@ rock = "foo"
 solid.rock = "bar"
 ```
 
+It is better to check if the value of an attribute is `undefined` rather than `hasOwnProperty` because the object may use the property for something if it is not a dynamic object.
+
 ### Locality
 
 - `let`: private
@@ -54,7 +56,7 @@ var answer = (a,b) => a * b // example returns a * b
 
 ## for-loop
 
-Use `let` in your for-loops:
+Use `let` in your for-loops because `var` makes the variable accessible outside the loop.
 
 ```javascript
 for (let i = 0; i < nums.length; i++)

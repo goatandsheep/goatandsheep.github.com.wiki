@@ -70,12 +70,14 @@ console.log(i)
 Be careful with string arithmetic.
 
 ```javascript
-'4' - '2'
-> "2"
-'2' - '4'
-> "-2"
-'4' + '4'
+'4' - '2' // subtraction works great
+> 2
+'2' - '4' // even negatives
+> -2
+'4' + '4' // addition is actually concatenation
 > "44"
 '4' - '2' + '2'
 > "22"
+'4' - '2' + parseInt('2') // use parseInt as often as possible. Preferably all the time.
+> 4
 ```

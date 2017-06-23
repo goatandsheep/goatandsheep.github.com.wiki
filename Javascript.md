@@ -64,3 +64,18 @@ for (let i = 0; i < nums.length; i++)
 console.log(i)
 }
 ```
+
+## Arithmetic
+
+Be careful with string arithmetic.
+
+```javascript
+'4' - '2'
+> "2"
+'2' - '4'
+> "-2"
+'4' + '4'
+> "44"
+'4' - '2' + '2'
+> "22"
+```

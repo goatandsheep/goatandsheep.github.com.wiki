@@ -42,6 +42,8 @@ solid.rock = "bar"
 
 Take caution when checking `hasOwnProperty` vs `attribute === undefined` because the object may define the property and leave it empty if it is not a dynamic object.
 
+`if ("undefined" === typeof variable) {`
+
 ### Locality
 
 - `let`: private

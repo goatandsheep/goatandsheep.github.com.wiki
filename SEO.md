@@ -10,3 +10,4 @@ Search Engine Optimization
 * Register on [Google Webmasters](https://blog.kissmetrics.com/beginners-guide-to-google-webmaster-tools/)
 * Register on Bing (default iOS search engine)
 * [Structured Data](https://yoast.com/google-webmaster-tools-search-appearance/): customize the types of information you highlight, such as calories of recipes, time to read, etc.
+* [Design URLs to be indexed easily](https://support.google.com/webmasters/answer/76329?hl=en)

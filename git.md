@@ -40,6 +40,8 @@
 
 ### Merging Changes from another branch
 
+A tip for merging is to use `origin/branchB` instead of `branchB` because be default it tries to merge the local copy of the branch.
+
 #### Keep your changes
 
 `git merge -X ours branchB`

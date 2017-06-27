@@ -40,7 +40,7 @@
 
 ### Merging Changes from another branch
 
-A tip for merging is to use `origin/branchB` instead of `branchB` because be default it tries to merge the local copy of the branch.
+A tip for merging is to use `origin/branchB` instead of `branchB` because be default it tries to merge the local copy of the branch, which may not have been updated. Alternatively, pull the most recent changes to branchB before merging.
 
 #### Keep your changes
 

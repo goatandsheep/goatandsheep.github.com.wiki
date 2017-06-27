@@ -9,16 +9,26 @@
 
 `npm install -g protractor`
 
-## Running
+## Configuration
 
 setup a `conf.js file`
 
-### With Selenium
+### Selenium
+
+Protractor doesn't come with Selenium out of the box so you have a choice of using a separate, local server or a remote server.
+
+#### Local
 
 1. Make sure you have `seleniumAddress: 'http://localhost:4444/wd/hub',` in your `conf.js`.
 2. Run `webdriver-manager start`
 3. Run `protractor conf.js`
 
-### Without Selenium
+#### Remote
 
 Remove `seleniumAddress: 'http://localhost:4444/wd/hub',` from your `conf.js`. You now use a remote Selenium server.
+
+## Test Specifications
+
+Each test is outlined in a separate specifications file, generally named something like `spec.js` file. I actually like to 
+use `*.e2e.test.js`
+

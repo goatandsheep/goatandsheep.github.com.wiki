@@ -33,3 +33,5 @@ Remove `seleniumAddress: 'http://localhost:4444/wd/hub',` from your `conf.js`. Y
 Each test is outlined in a separate specifications file, generally named something like `spec.js` file. I actually like to 
 use `*.e2e.test.js`
 
+To select all elements with a given class, use `element.all(by.css('.classname'))`
+

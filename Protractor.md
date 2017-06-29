@@ -2,6 +2,7 @@
 
 ## Tips
 
+* Protractor is very tightly knitted with Jasmine. Highly recommended that you look into that first
 * Make sure your version of chrome on the browser is the same as that of protractor:
     * `./node_modules/.bin/webdriver-manager update`
 

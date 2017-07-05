@@ -8,9 +8,14 @@ General layout of a web component
 
 ```html
 <link rel="import" href="path/to/imported-component.html">
+
 <dom-module id="custom-element-name">
     <template>
         <style>
+            :host {
+                /* styling of custom-element-name */
+                display: inline-block;
+            }
         </style>
         <div></div>
         <imported-component></imported-component>

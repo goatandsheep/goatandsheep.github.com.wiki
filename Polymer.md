@@ -48,7 +48,9 @@ General layout of a web component:
 
 General usage of web components:
 
-`<custom-element sampleProperty="chunky wunky"></custom-element>`
+```html
+<custom-element sampleProperty="chunky wunky"></custom-element>
+```
 
 ## Data Binding
 

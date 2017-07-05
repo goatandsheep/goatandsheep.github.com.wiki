@@ -4,7 +4,9 @@
 
 ## Building Components
 
-```
+General layout of a web component
+
+```html
 <dom-module id="custom-element-name">
     <template>
         <style>

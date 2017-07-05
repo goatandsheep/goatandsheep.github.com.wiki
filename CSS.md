@@ -6,5 +6,6 @@
       }
 ```
 
-Works: `<iron-icon an-attribute></iron-icon>`
-Doesn't work: `<iron-icon></iron-icon>`
+**Works**: `<iron-icon an-attribute></iron-icon>`
+
+**Doesn't work**: `<iron-icon></iron-icon>`

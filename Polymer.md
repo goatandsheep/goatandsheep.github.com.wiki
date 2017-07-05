@@ -4,7 +4,7 @@
 
 ## Building Components
 
-General layout of a web component
+General layout of a web component:
 
 ```html
 <link rel="import" href="path/to/imported-component.html">
@@ -29,7 +29,7 @@ General layout of a web component
         // notify: identify changes as events
         // reflectToAttribute: make two-way binding work
         return {
-          pressed: {
+          sampleProperty: {
             type: String,
             notify: true,
             reflectToAttribute: true,
@@ -45,6 +45,10 @@ General layout of a web component
   </script>
 </dom-module>
 ```
+
+General usage of web components:
+
+`<custom-element sampleProperty="chunky wunky"></custom-element>`
 
 ## Data Binding
 

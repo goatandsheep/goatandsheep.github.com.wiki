@@ -9,11 +9,11 @@ General layout of a web component
 ```html
 <link rel="import" href="path/to/imported-component.html">
 
-<dom-module id="custom-element-name">
+<dom-module id="custom-element">
     <template>
         <style>
             :host {
-                /* styling of custom-element-name, same as div#custom-element-name */
+                /* styling of custom-element, same as div#custom-element */
                 display: inline-block;
             }
         </style>

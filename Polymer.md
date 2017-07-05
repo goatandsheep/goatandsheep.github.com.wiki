@@ -13,7 +13,7 @@ General layout of a web component
     <template>
         <style>
             :host {
-                /* styling of custom-element-name */
+                /* styling of custom-element-name, same as div#custom-element-name */
                 display: inline-block;
             }
         </style>

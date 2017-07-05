@@ -23,3 +23,9 @@ General layout of a web component
     <script></script>
 </dom-module>
 ```
+
+## Data Binding
+
+`[[One-way data binding]]`
+
+`{{Two-way data binding}}`

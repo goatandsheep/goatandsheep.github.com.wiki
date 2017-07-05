@@ -20,7 +20,29 @@ General layout of a web component
         <div></div>
         <imported-component></imported-component>
     </template>
-    <script></script>
+    <script>
+    class IconToggle extends Polymer.Element {
+      static get is() {
+        return "custom-element";
+      }
+      static get properties() {
+        // notify: identify changes as events
+        // reflectToAttribute: make two-way binding work
+        return {
+          pressed: {
+            type: String,
+            notify: true,
+            reflectToAttribute: true,
+            value: "default value"
+          },
+        }
+      }
+      constructor() {
+        super();
+      }
+    }
+    customElements.define(IconToggle.is, IconToggle);
+  </script>
 </dom-module>
 ```
 

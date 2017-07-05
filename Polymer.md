@@ -7,11 +7,13 @@
 General layout of a web component
 
 ```html
+<link rel="import" href="path/to/imported-component.html">
 <dom-module id="custom-element-name">
     <template>
         <style>
         </style>
         <div></div>
+        <imported-component></imported-component>
     </template>
     <script></script>
 </dom-module>

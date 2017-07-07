@@ -73,8 +73,8 @@ General usage of web components:
 ### Characteristics
 
 * Attributes:
-    * 1DB: 
-    * 2DB: 
+    * 1DB: `<a href$="[[hostProperty]]">`
+    * 2DB: `<a href$="{{hostProperty}}">`
 * Properties:
-    * 1DB: 
-    * 2DB: 
+    * 1DB: `<my-element my-property="[[hostProperty]]">`
+    * 2DB: `<my-element my-property="{{hostProperty}}">`

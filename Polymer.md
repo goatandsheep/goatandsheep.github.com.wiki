@@ -66,6 +66,6 @@ General usage of web components:
 
 > Read more on the [documentation page](https://www.polymer-project.org/2.0/docs/devguide/data-binding)
 
-`[[One-way data binding]]`
+`[[One-way data binding]]`: takes first value it is assigned to, permanently
 
-`{{Two-way data binding}}`
+`{{Two-way data binding}}`: changes value when model changes

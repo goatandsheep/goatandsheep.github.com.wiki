@@ -66,6 +66,15 @@ General usage of web components:
 
 > Read more on the [documentation page](https://www.polymer-project.org/2.0/docs/devguide/data-binding)
 
-`[[One-way data binding]]`: takes first value it is assigned to, permanently
+`[[ One-way data binding ]]` (1DB): takes first value it is assigned to, permanently
 
-`{{Two-way data binding}}`: changes value when model changes
+`{{ Two-way data binding }}` (2DB): changes value when model changes
+
+### Characteristics
+
+* Attributes:
+    * 1DB: 
+    * 2DB: 
+* Properties:
+    * 1DB: 
+    * 2DB: 

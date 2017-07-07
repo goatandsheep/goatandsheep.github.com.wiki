@@ -4,8 +4,9 @@
 
 ## Setup
 
-1. `polymer init`
-2. `polymer serve`
+1. `npm install -g polymer-cli`
+2. `polymer init`
+3. `polymer serve`
 
 ## Building Components
 

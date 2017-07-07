@@ -26,7 +26,7 @@ General layout of a web component:
                 display: inline-block;
             }
         </style>
-        <content>The stuff between the opening and closing tags of the custom element goes here.</content>
+        <slot>The stuff between the opening and closing tags of the custom element goes here.</slot>
         <div></div>
         <imported-component></imported-component>
     </template>

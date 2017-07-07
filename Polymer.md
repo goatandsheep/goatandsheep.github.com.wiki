@@ -64,6 +64,8 @@ General usage of web components:
 
 ## Data Binding
 
+> Read more on the [documentation page](https://www.polymer-project.org/2.0/docs/devguide/data-binding)
+
 `[[One-way data binding]]`
 
 `{{Two-way data binding}}`

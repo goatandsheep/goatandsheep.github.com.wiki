@@ -79,5 +79,5 @@ General usage of web components:
     * 1DB: `<my-element my-property="[[hostProperty]]">`
     * 2DB: `<my-element my-property="{{hostProperty}}">`
 * Javascript - `camelCase`
-    * HTML - `kebab-case`
+    * HTML - `hyphen-delimited`
     * Note: it is case-sensitive and will interpret `cameLcase` as `came-Lcase`

@@ -78,3 +78,6 @@ General usage of web components:
 * Properties:
     * 1DB: `<my-element my-property="[[hostProperty]]">`
     * 2DB: `<my-element my-property="{{hostProperty}}">`
+* Javascript - `camelCase`
+    * HTML - `kebab-case`
+    * Note: it is case-sensitive and will interpret `cameLcase` as `came-Lcase`

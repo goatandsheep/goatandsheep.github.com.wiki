@@ -46,6 +46,7 @@ Take caution when checking `hasOwnProperty` vs `attribute === undefined` because
 
 ### Locality
 
+- forgetting to declare variables: global
 - `let`: private
 - `var`: public
 

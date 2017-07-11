@@ -8,3 +8,9 @@ Document Object Model
 
 * **Property**: DOM
 * **Attribute**: HTML
+
+## Compatibility
+
+```html
+<input pattern="regex" title="proper input format is: yyyy">
+```

@@ -12,5 +12,5 @@ Document Object Model
 ## Compatibility
 
 ```html
-<input pattern="regex" title="proper input format is: yyyy">
+<input pattern="regex" title="Error message instructing user about proper input format">
 ```

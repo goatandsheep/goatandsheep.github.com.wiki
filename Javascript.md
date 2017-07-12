@@ -53,7 +53,7 @@ but you **can** do:
 
 ```javascript
 const solid = {
-rock = "foo"
+  rock = "foo"
 }
 solid.rock = "bar"
 ```
@@ -82,7 +82,7 @@ Use `let` in your for-loops because `var` makes the variable accessible outside 
 ```javascript
 for (let i = 0; i < nums.length; i++)
 {
-console.log(i)
+  console.log(i)
 }
 ```
 

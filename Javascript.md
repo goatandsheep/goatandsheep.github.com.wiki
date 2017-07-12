@@ -28,6 +28,19 @@ function add(options) {
 }
 ```
 
+### Destructuring (ES6)
+
+```javascript
+add({
+  a: 1,
+  b: 2
+})
+
+function add({ a = 0, b = 0}) {
+  return a + b
+}
+```
+
 ## Files
 
 * `map`: help with debugging

@@ -81,3 +81,7 @@ General usage of web components:
 * Javascript - `camelCase`
     * HTML - `hyphen-delimited`
     * Note: it is case-sensitive and will interpret `cameLcase` as `came-Lcase`
+
+## Iron-input
+
+`allowedPattern`: accepted set of *characters*; use the HTML5 `pattern` attribute instead for regex

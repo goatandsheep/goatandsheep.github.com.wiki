@@ -1,13 +1,31 @@
 ## Overloading
 
-```
-function load()
+### No inputs
+
+```javascript
+function add()
 {
-  var var0 = arguments[0];
-  var var1 = arguments[1];
+  var a = arguments[0];
+  var b = arguments[1];
+  return a + b
 }
 
-load(1,2);
+add(1,2);
+```
+
+### Object input
+
+```javascript
+var options = {
+  a: 1,
+  b: 2
+}
+
+function add(options) {
+  var a = options.a || 0  // set default value
+  var b = options.b || 0
+  return a + b
+}
 ```
 
 ## Files

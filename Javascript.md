@@ -16,10 +16,10 @@ add(1,2);
 ### Object input
 
 ```javascript
-var options = {
+add({
   a: 1,
   b: 2
-}
+})
 
 function add(options) {
   var a = options.a || 0  // set default value

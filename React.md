@@ -1,9 +1,9 @@
->React and React-Native for beginners
+> React and React-Native for beginners
 
 * [introduction to React.js and Redux.js](https://chriscates.ca/learn): (coming soon)
 * Hint: make sure you have both server-side AND client-side rendering. Server-side rendering is crucial for when search engine crawlers examine your site
 
-##Windows Setup
+## Windows Setup
 
 [Partly stolen from this](https://facebook.github.io/react-native/docs/android-setup.html#content)
 
@@ -22,7 +22,7 @@
 9. [Download react-native-cli]
 
 
-###Web
+### Web
 
 4. In cmd, change directory to your project folder ([howto](http://ss64.com/nt/cd.html)).
 5. Download the following packages:
@@ -30,7 +30,7 @@
     2.  [browserify](http://browserify.org/) `npm install -g browserify`: helps you use npm packages on your pages.
 5. Download
 
-##React-Redux
+## React-Redux
 
 # 
 

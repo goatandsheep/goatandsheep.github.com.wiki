@@ -14,7 +14,7 @@
 5. Install [SourceTree](https://www.sourcetreeapp.com/) (or another git client). During the setup process, choose "Run Git from Windows Command Prompt"
 6. [Look more into git](https://www.reddit.com/r/hackitmac/wiki/git) if you don't know about it
 
-###Android
+### Android
 
 6. Install the latest version of [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 7. Download [Android SDK (you'll probably want Android Studio)](https://developer.android.com/sdk/installing/index.html)

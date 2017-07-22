@@ -22,3 +22,7 @@ Node Package Manager helps the community work together to build components of co
 
 1. Install all the packages in your directory: `npm init`
 2. Run: `node app.js`
+
+## NPM
+
+* Install: `npm install <package> --save`

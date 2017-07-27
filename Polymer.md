@@ -13,7 +13,7 @@
 
 ## Building Components
 
-General layout of a web component:
+### General layout of a web component
 
 ```html
 <link rel="import" href="path/to/imported-component.html">
@@ -56,10 +56,24 @@ General layout of a web component:
 </dom-module>
 ```
 
-General usage of web components:
+### General usage of web components
 
 ```html
 <custom-element sampleProperty="chunky wunky"></custom-element>
+```
+
+### Computed properties
+
+```javascript
+
+properties.computedProperty = {
+    type: Type,
+    computed: "computedFunction(inputs)"
+};
+computedFunction(inputs) {
+    return computedProperty;
+}
+
 ```
 
 ## Data Binding

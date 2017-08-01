@@ -49,3 +49,13 @@ A tip for merging is to use `origin/branchB` instead of `branchB` because be def
 #### Update your code with new changes
 
 `git merge -X theirs branchB`
+
+### Hot fix
+
+> Test merging a commit locally before committing to it
+
+1. `git cherry-pick <commit hash>`
+2. See / fix merge conflicts
+3. Test
+4. To revert marge: `git reset --hard`
+5. Else commit, push

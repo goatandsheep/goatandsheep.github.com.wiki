@@ -50,8 +50,11 @@ A tip for merging is to use `origin/branchB` instead of `branchB` because be def
 
 `git merge -X theirs branchB`
 
+## Processes
+
 ### Hot fix
 
+#### 1. Cherry pick
 > Test merging a commit locally before committing to it
 
 1. `git cherry-pick <commit hash>`
@@ -59,3 +62,10 @@ A tip for merging is to use `origin/branchB` instead of `branchB` because be def
 3. Test
 4. To revert marge: `git reset --hard`
 5. Else commit, push
+
+If cherry-pick doesn't work, step 2
+
+#### 2. Hotfix branch
+
+1. Create hotfix branch from production code
+2. Manually re-create fix in the production code without applying the new dev version

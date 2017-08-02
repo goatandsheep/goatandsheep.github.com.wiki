@@ -69,3 +69,12 @@ If cherry-pick doesn't work, step 2
 
 1. Create hotfix branch from production code
 2. Manually re-create fix in the production code without applying the new dev version
+
+### Undoing a test
+
+When you try something but it doesn't quite work out, but you learn stuff on the way, it may be useful to keep that code.
+
+1. Commit code
+2. Revert commit: `git revert <commit hex>`
+3. Commit message (I usually just leave it how it is). `:q` for the vim noobs.
+4. Push

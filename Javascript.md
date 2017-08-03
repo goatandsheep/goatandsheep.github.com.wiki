@@ -115,3 +115,8 @@ Be careful with string arithmetic.
 '4' - '2' + parseInt('2') // use parseInt as often as possible. Preferably all the time.
 > 4
 ```
+
+## Compiling
+
+* Transpiling: ES6,7 --> ES5
+* Minification / Uglification

@@ -6,8 +6,8 @@ Document Object Model
 
 ## Element Characteristics
 
-* **Property**: DOM
 * **Attribute**: HTML
+* **Property**: representation of an attribute in the HTML DOM tree. Once the browser parses an HTML element, the corresponding DOM node will be created which is an object thus having properties. 
 
 ## Compatibility
 

@@ -84,6 +84,8 @@ computedFunction(inputs) {
 
 `{{ Two-way data binding }}` (2DB): changes value when model changes
 
+Note: this only changes when the pointer changes, i.e. if you are pointing to an object or array and change values within it, you'll need to either manually fire the observer or have observers on the sub-properties if you want it to go off. Otherwise, nothing will happen upon changes within an object or array.
+
 ### Characteristics
 
 * Attributes:

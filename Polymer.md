@@ -101,3 +101,9 @@ Note: this only changes when the pointer changes, i.e. if you are pointing to an
 ## Iron-input
 
 `allowedPattern`: accepted set of *characters*; use the HTML5 `pattern` attribute instead for regex
+
+## Styling
+
+Inserting styles into the shadow DOM:
+
+[documentation](https://www.polymer-project.org/2.0/docs/devguide/style-shadow-dom)

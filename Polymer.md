@@ -90,6 +90,8 @@ Properties go down, events go up.
 
 **Bubbling**: event up one layer
 
+To send changes to a property up, you need to set `notify: true`
+
 ### Characteristics
 
 * Attributes:

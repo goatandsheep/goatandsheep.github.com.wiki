@@ -6,3 +6,11 @@ Focus:
 * blur
 * focusin
 * focusout
+
+## Browser Storage
+
+* LocalStorage: simple key-value storage, default on all browsers
+* IndexedDB: NoSQL local DB available everywhere except Safari
+* WebSQL: Safari's only advanced DB
+
+[PouchDB](https://pouchdb.com): abstraction layer across IndexedDB and WebSQL that works on more browsers than one or the other. Also works on Cordova and Node.js

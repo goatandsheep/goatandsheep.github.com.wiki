@@ -62,7 +62,13 @@
 <custom-element sampleProperty="chunky wunky"></custom-element>
 ```
 
+### Observers
+
+> **Setters**
+
 ### Computed properties
+
+> **Getters**: a special type of observer
 
 ```javascript
 

@@ -64,11 +64,40 @@
 
 ### Observers
 
-> **Setters**
+Can be used as a setter
+
+```javascript
+
+class XCustom extends Polymer.Element {
+
+  static get is() {return 'x-custom'; }
+
+  static get properties() {
+    return {
+      active: {
+        type: Boolean,
+        // Observer method identified by name
+        observer: '_activeChanged'
+      }
+      _active: {
+        type: Boolean
+      }
+    }
+  }
+
+  // Observer method defined as a class method
+  _activeChanged(newValue, oldValue) {
+    this.set('_active', newValue);
+  }
+}
+
+```
 
 ### Computed properties
 
-> **Getters**: a special type of observer
+> a special type of observer
+
+Can be used as a getter:
 
 ```javascript
 
@@ -78,6 +107,28 @@ properties.computedProperty = {
 };
 computedFunction(inputs) {
     return computedProperty;
+}
+
+class XCustom extends Polymer.Element {
+
+  static get is() {return 'x-custom'; }
+
+  static get properties() {
+    return {
+      active: {
+        type: Boolean,
+        computed: '_getter(_active)'
+      }
+      _active: {
+        type: Boolean
+      }
+    }
+  }
+
+  // Observer method defined as a class method
+  _getter(property) {
+    return property;
+  }
 }
 
 ```

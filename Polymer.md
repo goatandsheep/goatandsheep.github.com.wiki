@@ -167,6 +167,20 @@ To send changes to a property up, you need to set `notify: true`
     * HTML - `hyphen-delimited`
     * Note: it is case-sensitive and will interpret `cameLcase` as `came-Lcase`
 
+## Cloning
+
+When you need to know about sub-property changes and you cannot put observers on them, you need cloning. For example, when you're working with multiple instances of an app-storage element that controls the same key in localstorage, you cannot bubble the sub-property changes up from localstorage. What you need is **cloning**.
+
+```javascript
+
+var temp = this.data
+temp.property = newVal
+this.set('data', temp)
+
+```
+
+It works because it replaces the entire object, which notifies the other components. However, it's fairly expensive, so use sparingly.
+
 ## Iron-input
 
 `allowedPattern`: accepted set of *characters*; use the HTML5 `pattern` attribute instead for regex

@@ -97,7 +97,7 @@ class XCustom extends Polymer.Element {
 
 > a special type of observer
 
-Can be used as a getter:
+Generic use:
 
 ```javascript
 
@@ -108,6 +108,12 @@ properties.computedProperty = {
 computedFunction(inputs) {
     return computedProperty;
 }
+
+```
+
+Can be used as a getter:
+
+```javascript
 
 class XCustom extends Polymer.Element {
 

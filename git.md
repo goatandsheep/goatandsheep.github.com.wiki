@@ -78,3 +78,23 @@ When you try something but it doesn't quite work out, but you learn stuff on the
 2. Revert commit: `git revert <commit hex>`
 3. Commit message (I usually just leave it how it is). `:q` for the vim noobs.
 4. Push
+
+## Stash
+
+If you've made some changes but need to go to a different branch briefly before you're ready to commit you can use git stash
+
+Initial saving:
+
+`git stash`
+
+List saved stashes:
+
+`git stash list`
+
+Revert to first stash in list:
+
+`git stash apply`
+
+Reverting to saved stash:
+
+`git stash apply <number>`

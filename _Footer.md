@@ -1,0 +1,1 @@
+Thanks for reading and following along in my summaries. Let me know if you notice any discrepancies.

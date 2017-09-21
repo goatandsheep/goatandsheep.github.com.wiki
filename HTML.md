@@ -14,3 +14,9 @@ Document Object Model
 ```html
 <input pattern="regex" title="Error message instructing user about proper input format">
 ```
+
+## Lazy-Loading Images
+
+1. Generate a low-res version of your image that is 
+2. Blur
+3. WIP

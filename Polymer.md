@@ -195,7 +195,7 @@ Inserting styles into the shadow DOM:
 
 Handling events is simple:
 ```html
-<custom-element on-*event-name*="callback"></custom-element>
+<custom-element on-event-name="callback"></custom-element>
 ...
 callback() {
   // handle event

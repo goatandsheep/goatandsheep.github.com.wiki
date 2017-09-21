@@ -19,4 +19,5 @@ Document Object Model
 
 1. Generate a low-res version of your image that is 
 2. Blur
-3. WIP
+3. Convert image to Base64
+4. WIP

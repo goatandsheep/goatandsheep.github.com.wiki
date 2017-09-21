@@ -190,3 +190,14 @@ It works because it replaces the entire object, which notifies the other compone
 Inserting styles into the shadow DOM:
 
 [documentation](https://www.polymer-project.org/2.0/docs/devguide/style-shadow-dom)
+
+## Events
+
+Handling events is simple:
+```html
+<custom-element on-*event-name*="callback"></custom-element>
+...
+callback() {
+  // handle event
+}
+```

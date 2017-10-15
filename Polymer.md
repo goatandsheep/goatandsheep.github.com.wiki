@@ -155,6 +155,8 @@ Properties go down, events go up.
 
 To send changes to a property up, you need to set `notify: true`
 
+You can also send an event up on-event, e.g. `{{property::event}}`
+
 ### Characteristics
 
 * Attributes:

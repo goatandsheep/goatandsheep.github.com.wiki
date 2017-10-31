@@ -83,9 +83,14 @@ Take caution when checking `hasOwnProperty` vs `attribute === undefined` because
 
 ## Arrow Functions
 
+Useful for ensuring locality of the `this` keyword.
+
 ```javascript
 (inputVars) => valueReturned // generic
 var answer = (a,b) => a * b // example returns a * b
+(inputVars) => {
+return this.a * this.b
+}
 ```
 
 ## for-loop

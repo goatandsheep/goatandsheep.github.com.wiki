@@ -89,7 +89,7 @@ Useful for ensuring locality of the `this` keyword.
 (inputVars) => valueReturned // generic
 var answer = (a,b) => a * b // example returns a * b
 (inputVars) => {
-  return this.a * this.b
+  return this.a * this.b // if you need a multi-line function, which uses `this`
 }
 ```
 

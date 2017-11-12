@@ -2,6 +2,13 @@
 
 > Fairly similar in concepts to Polymer, so will probably refer to explanations of concepts in Polymer section
 
+## Templating
+
+There are two ways of accessing data:
+
+* Mustache syntax: `{{variable}}` - used when binding data inside template property or real HTML
+* `${variable}` - used when binding data anywhere else
+
 ## Components
 
 ```javascript

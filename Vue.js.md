@@ -80,7 +80,7 @@ let app = new Vue({
 
 ## HTML Properties
 
-`v-for="<indexName> in <array>"`: loop through value
+`v-for="<indexName> in <array>"` or `v-for="(<indexName>, index) in <array>"`: loop through value
 
 `v-if="<Boolean>"`: run after the `v-for`, displays if `true`
 

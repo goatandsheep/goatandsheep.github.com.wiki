@@ -63,7 +63,9 @@ However, make sure you remove the tag before you run the code.
 
 > See observers in Polymer
 
-Functions in the app scope will be ran on load, e.g.
+### Special Hooks
+
+`created` will be ran on load, e.g.
 
 ```javascript
 let app = new Vue({
@@ -75,3 +77,5 @@ let app = new Vue({
     }
 })
 ```
+
+`mounted` will be run after it renders

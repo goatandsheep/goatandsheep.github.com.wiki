@@ -90,5 +90,5 @@ let app = new Vue({
 
 ## Props vs Data
 
-* `props` are passed from the parent
-* `data` is defined within component
+* `props` are bound from the parent and read-only within the child
+* `data` is defined within component and modifiable within the component

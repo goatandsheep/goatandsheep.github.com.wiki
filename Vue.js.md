@@ -61,10 +61,6 @@ However, make sure you remove the tag before you run the code.
 
 ## Hooks
 
-> See observers in Polymer
-
-### Special Hooks
-
 `created` will be ran on load, e.g.
 
 ```javascript
@@ -79,3 +75,15 @@ let app = new Vue({
 ```
 
 `mounted` will be run after it renders
+
+`modified` is like an observer that observes all properties in a component, i.e. it runs if any properties are changed
+
+## HTML Properties
+
+`v-for` {Array}: loop through value
+
+`v-if` {Boolean}: run after the `v-for`, displays if `true`
+
+`v-bind:<property>`: value of a component property
+
+`v-model`:

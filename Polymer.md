@@ -139,6 +139,8 @@ class XCustom extends Polymer.Element {
 
 ```
 
+Can also be used to clean data from input fields before submitting to the server.
+
 ## Data Binding
 
 > Read more on the [documentation page](https://www.polymer-project.org/2.0/docs/devguide/data-binding)

@@ -33,7 +33,7 @@ let numberCounter = Vue.component('numberCounter', {
 
 ```html
 <div id="app">
-<number-counter></number-counter>
+<number-counter v-bind:add-num="5"></number-counter>
 </div>
 ```
 

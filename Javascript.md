@@ -28,6 +28,15 @@ function add(options) {
 }
 ```
 
+or using es6:
+
+```javascript
+function add(options) {
+  let {a, b} = options
+  return a + b
+}
+```
+
 ### Destructuring (ES6)
 
 ```javascript

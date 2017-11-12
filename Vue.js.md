@@ -1,0 +1,51 @@
+## Overview
+
+> Fairly similar in concepts to Polymer, so will probably refer to explanations of concepts in Polymer section
+
+## Components
+
+```javascript
+let numberCounter = Vue.component('numberCounter', {
+    template: `
+    <div>
+        <div>Count: {{this.count}}</div>
+        <button class="vue-btn" @click="increment">Increment by {{addNum}}</button>
+    </div>
+    `,
+    data() {
+        return {
+            count: 0
+        }
+    },
+    methods: {
+        increment() {
+            this.count += this.addNum
+        }
+    },
+    props: {
+        addNum: {
+            type: Number,
+            default: 1
+        }
+    }
+})
+```
+
+You can also use [lit-html](https://github.com/PolymerLabs/lit-html) when you're coding to get syntax highlighting within the template by tagging with the word `html` before the backtick:
+
+```javascript
+{
+template: html`
+    <div>
+        <div>Count: {{this.count}}</div>
+        <button class="vue-btn" @click="increment">Increment by {{addNum}}</button>
+    </div>
+    `
+}
+
+```
+However, make sure you remove the tag before you run the code.
+
+## Hooks
+
+> See observers in Polymer

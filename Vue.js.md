@@ -87,3 +87,8 @@ let app = new Vue({
 `v-bind:<property>`: value of a component property
 
 `v-model`:
+
+## Props vs Data
+
+* `props` are passed from the parent
+* `data` is defined within component

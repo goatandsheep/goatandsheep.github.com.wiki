@@ -31,6 +31,12 @@ let numberCounter = Vue.component('numberCounter', {
 })
 ```
 
+```html
+<div id="app">
+<number-counter></number-counter>
+</div>
+```
+
 You can also use [lit-html](https://github.com/PolymerLabs/lit-html) when you're coding to get syntax highlighting within the template by tagging with the word `html` before the backtick:
 
 ```javascript

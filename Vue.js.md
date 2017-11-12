@@ -62,3 +62,16 @@ However, make sure you remove the tag before you run the code.
 ## Hooks
 
 > See observers in Polymer
+
+Functions in the app scope will be ran on load, e.g.
+
+```javascript
+let app = new Vue({
+    el: '#app',
+    data: {
+    },
+    created() {
+        alert(`The time is ${Date.now().toLocaleString()}`)
+    }
+})
+```

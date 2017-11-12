@@ -84,9 +84,9 @@ let app = new Vue({
 
 `v-if` {Boolean}: run after the `v-for`, displays if `true`
 
-`v-bind:<property>`: value of a `props` property
+`v-bind:<props>`: value of a `props` property
 
-`v-model`: value of a `data` property
+`v-model="<data>"`: value of a `data` property
 
 ## Props vs Data
 

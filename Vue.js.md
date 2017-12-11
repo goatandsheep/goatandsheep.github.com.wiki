@@ -92,7 +92,14 @@ let app = new Vue({
 
 > Vue comes with some special HTML properties that act as DOM modifiers. One thing to remember about these modifiers is that they don't require mustache syntax-they can be accessed directly as javascript values.
 
-`v-for="<indexName> in <array>"` or `v-for="(<indexName>, index) in <array>"`: loop through array
+#### V-For
+
+> loop through array
+
+* `<div v-for="<indexName> in <array>" :key="<indexName.id>"></div>`
+* `<div v-for="(<indexName>, index) in <array>" :key="index"></div>`
+
+#### Others
 
 `v-if="<Boolean>"`: run after the `v-for`, displays if `true`
 

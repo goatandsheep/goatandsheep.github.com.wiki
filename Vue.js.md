@@ -106,6 +106,8 @@ let app = new Vue({
 * `<div v-for="<indexName> in <array>" :key="<indexName.id>"></div>`
 * `<div v-for="(<indexName>, index) in <array>" :key="index"></div>`
 
+[Modifying array in v-for](https://vuejs.org/v2/guide/list.html#Replacing-an-Array)
+
 #### Others
 
 `v-if="<Boolean>"`: run after the `v-for`, displays if `true`

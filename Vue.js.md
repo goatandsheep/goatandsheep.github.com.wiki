@@ -92,6 +92,13 @@ let app = new Vue({
 
 > Vue comes with some special HTML properties that act as DOM modifiers. One thing to remember about these modifiers is that they don't require mustache syntax-they can be accessed directly as javascript values.
 
+#### V-Bind
+
+> value of a `props` property
+
+* Full: `v-bind:<propName>="<value>"`
+* Short-hand: `:<propName>="<value>"`
+
 #### V-For
 
 > loop through array
@@ -102,8 +109,6 @@ let app = new Vue({
 #### Others
 
 `v-if="<Boolean>"`: run after the `v-for`, displays if `true`
-
-`v-bind:<propName>="<value>"`: value of a `props` property
 
 `v-model="<data>"`: value of a `data` property
 

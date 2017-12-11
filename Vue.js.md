@@ -80,6 +80,16 @@ let app = new Vue({
 
 ## HTML Properties
 
+### Bound Properties
+
+> I don't know the proper name of these, but when you bind to an attribute, regardless of whether or not it's a custom element or regular element, you need to treat it differently and don't feel like you need to use moustache notation for that
+
+* DO: `<div href="https://google.com"></div>`
+* DON'T: `<div href="{{link}}"></div>`
+* DO: `<div :href="link"></div>`
+
+### Special Attributes
+
 > Vue comes with some special HTML properties that act as DOM modifiers. One thing to remember about these modifiers is that they don't require mustache syntax-they can be accessed directly as javascript values.
 
 `v-for="<indexName> in <array>"` or `v-for="(<indexName>, index) in <array>"`: loop through array

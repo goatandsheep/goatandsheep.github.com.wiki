@@ -118,3 +118,26 @@ let app = new Vue({
 
 * `props` are bound from the parent and read-only within the child
 * `data` is defined within component and modifiable within the component
+
+## Routing
+
+### Setting up routes
+
+In `main.js`:
+
+```javascript
+const routes = [
+  { path: '/data/:type' }
+]
+```
+
+### Accessing Routes Data
+
+```javascript
+
+data() {
+  return {
+    type: this.$route.params.type
+  }
+}
+```

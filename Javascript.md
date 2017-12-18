@@ -41,11 +41,11 @@ or using [rest parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScri
 
 ```javascript
 var add = function(...args){
-var sum = 0;
-args.map((i) => {sum += i});
-return sum;
+  var sum = 0;
+  args.map((i) => {sum += i});
+  return sum;
 }
-add(4, 3, 6) // 13
+add(4, 3, 6); // 13
 ```
 ### Destructuring (ES6)
 

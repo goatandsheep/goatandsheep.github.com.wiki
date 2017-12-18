@@ -40,12 +40,12 @@ function add(options) {
 or using [rest parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters)
 
 ```javascript
-var bobx = function(...args){
-var total=0;
-args.map((i) => {total += i});
-return total;
+var add = function(...args){
+var sum = 0;
+args.map((i) => {sum += i});
+return sum;
 }
-bobx(4, 3, 6) // 13
+add(4, 3, 6) // 13
 ```
 ### Destructuring (ES6)
 

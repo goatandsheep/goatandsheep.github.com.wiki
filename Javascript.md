@@ -45,8 +45,7 @@ var total=0;
 args.map((i) => {total += i});
 return total;
 }
-bobx(4, 3, 6)
-> 13
+bobx(4, 3, 6) // 13
 ```
 ### Destructuring (ES6)
 

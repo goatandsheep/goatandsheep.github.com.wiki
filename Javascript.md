@@ -144,3 +144,7 @@ Be careful with string arithmetic.
 
 * Transpiling: ES6,7 --> ES5
 * Minification / Uglification
+
+## Imports
+
+Best thing when importing components is to have relative imports to allow you to move your application around to different directories.

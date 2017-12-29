@@ -95,7 +95,7 @@ class XCustom extends Polymer.Element {
 
 ### Computed properties
 
-> a special type of observer
+> a special type of property that lets you save a function as a property, while still having an attached observer
 
 Generic use:
 
@@ -139,7 +139,8 @@ class XCustom extends Polymer.Element {
 
 ```
 
-Can also be used to clean data from input fields before submitting to the server.
+* Can be used to clean data from input fields before submitting to the server.
+* Takes no memory
 
 ## Data Binding
 

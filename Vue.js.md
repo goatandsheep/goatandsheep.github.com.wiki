@@ -141,3 +141,7 @@ data() {
   }
 }
 ```
+
+## Vuex
+
+> A central store of global information for your application

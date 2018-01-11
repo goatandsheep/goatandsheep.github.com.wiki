@@ -199,11 +199,12 @@ Inserting styles into the shadow DOM:
 Handling events is simple:
 ```html
 <custom-element on-event-name="callback"></custom-element>
-...
+<script>
 callback() {
   // handle event
   console.log(event)
 }
+</script>
 ```
 
 Property events: if `propertyName` changed, it bubbles an event named `property-name-changed`

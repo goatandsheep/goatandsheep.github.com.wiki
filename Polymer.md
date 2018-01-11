@@ -206,3 +206,5 @@ callback() {
   // handle event
 }
 ```
+
+Property events: if `propertyName` changed, it bubbles an event named `property-name-changed`

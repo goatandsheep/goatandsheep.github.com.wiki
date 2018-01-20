@@ -57,7 +57,7 @@
 ### General usage of web components
 
 ```html
-<custom-element sampleProperty="chunky wunky"></custom-element>
+<custom-element sample-property="chunky wunky"></custom-element>
 ```
 
 ### Observers

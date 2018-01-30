@@ -99,3 +99,30 @@
         - calling it a second time unsubscribes
     - specifies which reducer to use
 - **Reducer**: specifies what the affect is on the state when an action is called
+
+## Convert HTML to React
+
+1. Copy the body of your `page.html`
+
+2. Make a folder for components and stick it in a file called `page.jsx` between this:
+
+   var Demo = React.createClass({
+
+   ```
+   render: function () {
+   	return (
+   ```
+
+and that:
+
+```
+		);
+	}
+});
+```
+
+3) Change `class` to `className`, `f` to `htmlf`
+
+4) Add a `/` at the end of all tags that don't have closing tags because it renders XML. This makes the tag something called a **Self-closing tag**. Some examples include:
+
+- input

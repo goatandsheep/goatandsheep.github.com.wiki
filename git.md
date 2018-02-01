@@ -100,3 +100,9 @@ Revert to first stash in list:
 Reverting to saved stash:
 
 `git stash apply <number>`
+
+### Editing in the wrong branch
+
+1. `git stash`
+2. `git checkout correct-branch`
+3. `git stash pop`

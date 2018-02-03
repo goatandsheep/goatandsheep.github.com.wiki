@@ -114,6 +114,8 @@ let app = new Vue({
 
 `v-model="<data>"`: value of a `data` property
 
+[Lazy loading](https://alexjoverm.github.io/2017/07/16/Lazy-load-in-Vue-using-Webpack-s-code-splitting/)
+
 ## Props vs Data
 
 * `props` are bound from the parent and read-only within the child

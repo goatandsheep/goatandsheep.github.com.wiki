@@ -6,7 +6,7 @@
 
 `git clone --depth=5 https://github.com/angular/angular-phonecat.git`
 
-Clone to server with self-signed certificate: `git -c http.sslVerify=false clone https://example.com/path/to/git`
+Clone to server with self-signed certificate: `git config http.sslVerify "false"`
 
 ## Cleaning your local workspace
 

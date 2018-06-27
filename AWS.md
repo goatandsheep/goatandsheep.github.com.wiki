@@ -6,5 +6,5 @@
 
 Initially: `npm install -g serverless`
 
-Setup: `serverless -t <template-name>`, e.g. `serverless -t aws-nodejs`
+Setup: `serverless create -t <template-name>`, e.g. `serverless create -t aws-nodejs`
 

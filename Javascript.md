@@ -140,6 +140,20 @@ Be careful with string arithmetic.
 > 4
 ```
 
+## Async-await
+
+### Error handling
+
+```javascript
+const Hello = async () => {
+    try {
+        await updateUser()
+    } catch (err) {
+        console.error(err)
+    }
+}
+```
+
 ## Compiling
 
 * Transpiling: ES6,7 --> ES5

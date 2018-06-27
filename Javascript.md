@@ -117,7 +117,7 @@ var answer = (a,b) => a * b // example returns a * b
 Use `let` in your for-loops because `var` makes the variable accessible outside the loop.
 
 ```javascript
-for (let i = 0; i < nums.length; i++)
+for (let i = 0, len = nums.length; i < len; i++)
 {
   console.log(i)
 }

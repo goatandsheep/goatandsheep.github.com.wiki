@@ -1,0 +1,1 @@
+Dependency manager: `dep` does not replace `go get` https://golang.github.io/dep/docs/FAQ.html#does-dep-replace-go-get

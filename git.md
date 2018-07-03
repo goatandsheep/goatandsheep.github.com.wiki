@@ -133,3 +133,5 @@ Or if you look at the history, you can get the commit hash and do:
 1. `git checkout <branch>`
 2. `git rebase -i <hash>`
 3. `git push -f origin branch`
+
+When you get to the interactive rebase screen, change the pick to squash for the commits you are trying to squash.

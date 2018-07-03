@@ -106,3 +106,21 @@ Reverting to saved stash:
 1. `git stash`
 2. `git checkout correct-branch`
 3. `git stash pop`
+
+## Branching strategies
+
+### Merge
+
+Easy, but relies on multiple histories of code.
+
+1. After changes are ready, merge current state of `master` into the feature branch: `git pull` `git merge origin/master`
+2. Resolve conflicts
+3. Push changes: `git commit -m "merges+conflicts"` `git push`
+4. Create pull request
+
+This creates an additional commit for the merge itself.
+
+### Rebase
+
+A trickier strategy uses `rebase` to make for cleaner progression because it ensures a linear code history. Rebase to change the course of time to make your current code changes happen after the current changes in master. It can be tricky to use when you have already pushed some of the changes to remote.
+

@@ -1,1 +1,15 @@
+* pkg: internal libraries, i.e. homemade stuff
+* vendor: dependencies
+
 Dependency manager: `dep` does not replace `go get` https://golang.github.io/dep/docs/FAQ.html#does-dep-replace-go-get
+
+`dep ensure <library>` for libraries
+
+pkg in tld is like compiled garbage of links like in C
+
+Go will pull the top of master for each dependency, so using **vendor** will ensure the version you need is available.
+
+## Error Handling ##
+
+* Don't use panic: kills the entire application
+* [Pipelining](https://blog.golang.org/pipelines): Check for errors and bubble them up to the top

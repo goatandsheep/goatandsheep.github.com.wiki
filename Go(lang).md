@@ -5,6 +5,8 @@ Dependency manager: `dep` does not replace `go get` https://golang.github.io/dep
 
 `dep ensure <library>` for libraries
 
+`go get ./...`
+
 pkg in tld is like compiled garbage of links like in C
 
 Go will pull the top of master for each dependency, so using **vendor** will ensure the version you need is available.

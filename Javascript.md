@@ -157,16 +157,12 @@ const Hello = async () => {
 ### Looping
 
 ```javascript
-async function asyncForEach(array, callback) {
-  for (let index = 0, len = array.length; index < len; index++) {
-    await callback(array[index], index, array)
-  }
+let asyncFor = (arr, func) => {
+  arr.forEach( async(item)=> func(item)) 
 }
-asyncForEach([1, 2, 3], async (num) => {
-  await waitFor(50)
-  console.log(num)
-})
-console.log('Done')
+// e.g. asyncFor([1,2,3], run)
+
+
 ```
 
 ## Compiling
@@ -177,3 +173,7 @@ console.log('Done')
 ## Imports
 
 Best thing when importing components is to have relative imports to allow you to move your application around to different directories.
+
+## fetch
+
+Cross-origin: fetch('url', { mode: 'no-cors'})

@@ -22,5 +22,5 @@ Go will pull the top of master for each dependency, so using **vendor** will ens
 
 ## Types
 
-**cast**: []string(<var>)
-**convert**: []string{<var>}
+* **cast**: []string(<var>)
+* **convert**: []string{<var>}

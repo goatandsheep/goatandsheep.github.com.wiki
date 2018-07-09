@@ -19,3 +19,8 @@ Go will pull the top of master for each dependency, so using **vendor** will ens
 ## Function Definition ##
 
 `func(<structs you need>) FunctionName(<parameters>) <output type> {}`
+
+## Types
+
+**cast**: []string(<var>)
+**convert**: []string{<var>}

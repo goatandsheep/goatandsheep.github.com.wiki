@@ -15,3 +15,7 @@ Go will pull the top of master for each dependency, so using **vendor** will ens
 
 * Don't use panic: kills the entire application
 * [Pipelining](https://blog.golang.org/pipelines): Check for errors and bubble them up to the top
+
+## Function Definition ##
+
+func(<structs you need>) FunctionName(<parameters>) <output type> {}

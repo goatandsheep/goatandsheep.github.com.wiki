@@ -177,3 +177,7 @@ Best thing when importing components is to have relative imports to allow you to
 ## fetch
 
 Cross-origin: fetch('url', { mode: 'no-cors'})
+
+## filter
+
+`Array.from(new Set(xs)).filter(x => xs2.includes(x))`

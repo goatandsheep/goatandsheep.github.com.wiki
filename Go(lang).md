@@ -13,7 +13,7 @@ Go will pull the top of master for each dependency, so using **vendor** will ens
 
 ## Error Handling ##
 
-* Don't use panic: kills the entire application
+* Use `panic('error message')` sparingly: kills the entire application
 * [Pipelining](https://blog.golang.org/pipelines): Check for errors and bubble them up to the top
 
 ## Function Definition ##
@@ -24,3 +24,4 @@ Go will pull the top of master for each dependency, so using **vendor** will ens
 
 * **cast**: []string(<var>)
 * **convert**: []string{<var>}
+

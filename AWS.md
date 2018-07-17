@@ -12,7 +12,10 @@ Setup: `serverless create -t <template-name>`, e.g. `serverless create -t aws-no
 
 > Serverless GraphQL interface to database, such as DynamoDB
 
-AppSync is a managed back end that let's you focus on your GraphQL schema and less on server management and pipelining. It's great for interfacing with a database that it modified by and triggers existing lambdas because of its simplicity. The GUI helps you generate the queries, mutations, and subscriptions using the basic interfaces you provide it. It also allows you to execute your actions to ensure that you've configured it properly before you move from the GUI to your codebase.
+* **What**: back end API that helps you focus on your GraphQL schema by connecting it to your database and syncing changes
+* **Why**: if you need a simple back end that directly interfaces with your database, especially if your database is modified by and triggers existing lambdas for more complicated tasks
+* **How**: a GUI helps you generate the queries, mutations, and subscriptions using the basic interfaces you provide it. It also allows you to test out your actions to ensure that you've configured it properly before you move from working on the GUI to your codebase.
+
 
 ## Amplify
 

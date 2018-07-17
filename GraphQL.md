@@ -1,4 +1,4 @@
-Another way to connect to your server that allows synchronization and is great for changing APIs.
+Another way to connect to your server that allows synchronization and is great for changing APIs. The beauty is that the back end manages the raw data and sends event updates when there are changes while the front end organizes the data. This is great because front end data requirements often change faster than the back end can handle them.
 
 ## Concepts
 
@@ -13,6 +13,8 @@ Another way to connect to your server that allows synchronization and is great f
 ### Resolvers
 
 > Retrievers of the data that relate and filter
+
+Most of it is found on the 
 
 ## Server
 

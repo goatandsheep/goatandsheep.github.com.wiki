@@ -26,3 +26,8 @@ The downside is that features will be auto-generated, which means you won't alwa
 
 * Services may be generated in your default region as opposed to the region of your configuration
 * Very difficult to change Cognito, such as removing SMS confirmation
+
+### GraphQL Client
+
+1. Make changes and experiment with queries in online GUI
+2. Run `awsmobile push`

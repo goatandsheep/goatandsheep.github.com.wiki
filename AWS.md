@@ -4,6 +4,8 @@
 
 ## Lambda
 
+> Simple, event-triggered server that autoscales and will turn off when not in use to save money
+
 Initially: `npm install -g serverless`
 
 Setup: `serverless create -t <template-name>`, e.g. `serverless create -t aws-nodejs`

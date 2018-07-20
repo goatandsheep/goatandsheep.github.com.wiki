@@ -11,6 +11,10 @@ pkg in tld is like compiled garbage of links like in C
 
 Go will pull the top of master for each dependency, so using **vendor** will ensure the version you need is available.
 
+## Pointers
+
+Pass them only if you want to mutate the item directly
+
 ## Error Handling ##
 
 * Use `panic('error message')` sparingly: kills the entire application
@@ -25,3 +29,7 @@ Go will pull the top of master for each dependency, so using **vendor** will ens
 * **cast**: []string(<var>)
 * **convert**: []string{<var>}
 
+## Marshalling
+
+* Marshall: doesn't take pointer, makes a copy
+* Umarshall: takes a pointer, only returns error and mutates message

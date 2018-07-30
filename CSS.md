@@ -16,3 +16,7 @@
 * Types:
     * TTF
     * OTF
+
+## Scrollbars
+
+An ugly thing about the web is that a lot of the time nowadays, scrollbars disappear and you won't know it. [This article](https://css-tricks.com/custom-scrollbars-in-webkit/) describes how to make a custom scrollbar.

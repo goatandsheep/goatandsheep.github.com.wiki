@@ -26,7 +26,7 @@ Managed login. Each application can use a separate user pool to authorize your u
 
 After you create your user pool, you cannot modify the attributes you've initially selected. To add more, you need to add a custom attribute. To reference custom attributes, you must prefix the name of your attribute with `custom:`. For example, if there is an attribute named `location`. You will reference it under `user.attributes[custom:location]`.
 
-If you have an API that needs to access resources protected by Cognito User Pools, you need to do something funky.
+If you have an API that needs to access resources protected by Cognito User Pools, you need to [do something funky](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-enable-cognito-user-pool.html).
 
 ## Amplify
 

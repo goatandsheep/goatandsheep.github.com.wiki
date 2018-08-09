@@ -18,6 +18,15 @@ Setup: `serverless create -t <template-name>`, e.g. `serverless create -t aws-no
 * **Why**: if you need a simple back end that directly interfaces with your database, especially if your database is modified by and triggers existing lambdas for more complicated tasks
 * **How**: a GUI helps you generate the queries, mutations, and subscriptions using the basic interfaces you provide it. It also allows you to test out your actions to ensure that you've configured it properly before you move from working on the GUI to your codebase.
 
+Note: subscriptions only subscribe to internal mutations. To subscribe to DynamoDB changes that occur outside of AppSync, you need to do something funky.
+
+## Cognito
+
+Managed login. Each application can use a separate user pool to authorize your users.
+
+After you create your user pool, you cannot modify the attributes you've initially selected. To add more, you need to add a custom attribute. To reference custom attributes, you must prefix the name of your attribute with `custom:`. For example, if there is an attribute named `location`. You will reference it under `user.attributes[custom:location]`.
+
+If you have an API that needs to access resources protected by Cognito User Pools, you need to do something funky.
 
 ## Amplify
 

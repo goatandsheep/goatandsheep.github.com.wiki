@@ -51,3 +51,14 @@ The downside is that features will be auto-generated, which means you won't alwa
 
 1. Make changes and experiment with queries in online AppSync GUI
 2. Run `awsmobile push`
+
+## CloudFront
+
+### Setting up a static site
+
+I know this has been done countless times, but here's why my tutorial is better than the others: it handles custom routers and it keeps the S3 bucket private.
+
+1. Setup your S3 bucket to be for Static Web hosting, but don't give the public any access.
+2. Create a new CloudFront Distribution that points to the website or add the origin. Make sure it uses a custom origin access identity.
+3. Go to the error pages tab and make sure both 403 and 404 are handled by `/index.html` with a response code of `200`. This will make sure the routes are handled by the client.
+4. Go back to the S3 bucket and add the custom origin access identity with read and list permissions.

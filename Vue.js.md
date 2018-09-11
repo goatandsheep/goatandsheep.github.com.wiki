@@ -133,6 +133,8 @@ const routes = [
 ]
 ```
 
+To be predictable, redirect all `/data/:type/` to `/data/:type`
+
 ### Accessing Routes Data
 
 ```javascript

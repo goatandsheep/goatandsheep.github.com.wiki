@@ -59,6 +59,8 @@ The downside is that features will be auto-generated, which means you won't alwa
 I know this has been done countless times, but here's why my tutorial is better than the others: it handles custom routers and it keeps the S3 bucket private.
 
 1. Setup your S3 bucket to be for Static Web hosting, but don't give the public any access.
-2. Create a new CloudFront Distribution that points to the website or add the origin. Make sure it uses a custom origin access identity.
-3. Go to the error pages tab and make sure both 403 and 404 are handled by `/index.html` with a response code of `200`. This will make sure the routes are handled by the client.
+2. Create a new CloudFront Distribution that points to the website or add the origin. Make sure it uses a custom origin access identity. Set your default behavior to redirect HTTP to HTTPS
+3. Go to the error pages tab and make sure both 403 and 404 are handled by `/index.html` with a response code of `200`. This will make sure the routes are handled by the client. Also make the default root object `index.html`.
 4. Go back to the S3 bucket and add the custom origin access identity with read and list permissions.
+5. `aws sync dist s3://<name-of-bucket> --cache-control private,max-age=172800 --delete`
+6. `aws cloudfront create-invalidation --distribution-id <cloudfront-distribution-id> --paths /index.html`

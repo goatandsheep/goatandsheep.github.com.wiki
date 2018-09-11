@@ -64,3 +64,13 @@ I know this has been done countless times, but here's why my tutorial is better 
 4. Go back to the S3 bucket and add the custom origin access identity with read and list permissions.
 5. `aws sync dist s3://<name-of-bucket> --cache-control private,max-age=172800 --delete`
 6. `aws cloudfront create-invalidation --distribution-id <cloudfront-distribution-id> --paths /index.html`
+
+If you're dynamically getting the bucket name and cloudfront distributionId from an `aws-exports.js`, use the following npm scripts:
+
+```json
+{
+"purge": "aws cloudfront create-invalidation --distribution-id $(shx grep \"aws_content_delivery_cloudfront_id\" ./src/aws-exports.js | sed \"s/  aws_content_delivery_cloudfront_id: \\'\\(.*\\)\\'\\,/\\1/\") --paths /index.html",
+"sync": "aws s3 sync dist $(shx grep \"aws_content_delivery_bucket:\" ./src/aws-exports.js | sed \"s/  aws_content_delivery_bucket: \\'\\(.*\\)\\'\\,/s3:\\/\\/\\1/\") --cache-control private,max-age=172800 --delete",
+"publish": "npm run build && npm run sync && npm run purge"
+}
+```

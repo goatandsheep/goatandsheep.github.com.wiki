@@ -1,3 +1,7 @@
+## Permissions
+
+* the easiest way to use the AWS CLI without running into permissions issues is to add your ssh key
+
 ## Elastic Beanstalk
 
 * `brew install awsebcli`

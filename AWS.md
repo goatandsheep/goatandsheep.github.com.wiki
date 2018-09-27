@@ -106,6 +106,7 @@ Each system generated from a CloudFormation template is known as a **stack**. Ea
 
 - [Use this list of env variables](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/pseudo-parameter-reference.html)
 - You don't need to use `!Join` use `!Sub` as it's less gross
+- Give lambdas function names and make them kebab case, i.e. `kebab-case`
 
 ### Circular Dependencies
 
@@ -114,6 +115,6 @@ Where you need to use an arn:
 - Avoid `!Ref`
 - Avoid `!Sub {sub.arn}`
 - Avoid `DependsOn`
-- Enter the arn directly ([use the appropriate arn structure](https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html)), e.g.
-  - `FunctionName: ${DeploymentName}-${Env}-ConfigExporter`
-  - `Function: !Sub arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${DeploymentName}-${Env}-ConfigExporter`
+- Enter the arn directly ([use the appropriate arn structure](https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html)) by copying the string from where you declared the name of the resource, e.g.
+  - `FunctionName: ${DeploymentName}-${Env}-config-exporter`
+  - `Function: !Sub arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${DeploymentName}-${Env}-config-exporter`

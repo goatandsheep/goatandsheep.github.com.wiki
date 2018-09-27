@@ -105,10 +105,11 @@ CloudFormation is basically a config that lets you generate a full system, inclu
 Each system generated from a CloudFormation template is known as a **stack**. Each stack is generated with the template file alone. That means that for you to use code, assets, etc. you'll likely have to upload it to S3 before using it. For that reason, you generally upload 2 templates: one for initializing the S3 bucket and things that may result in circular dependencies, and a second one that has a complete configuration including links to the code that you need to use. Initially, you create the stack using the first one. Wherever things aren't fully setup, you'd have a bit of fake data. Then you'd **update** the stack using the second one.
 
 - [Use this list of env variables](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/pseudo-parameter-reference.html)
-
 - You don't need to use `!Join` use `!Sub` as it's less gross
 
-To avoid circular dependencies, where you need to use an arn:
+### Circular Dependencies
+
+Where you need to use an arn:
 
 - Avoid `!Ref`
 - Avoid `!Sub {sub.arn}`

@@ -108,12 +108,11 @@ Each system generated from a CloudFormation template is known as a **stack**. Ea
 
 - You don't need to use `!Join` use `!Sub` as it's less gross
 
-A top to avoid circular dependencies is if you need to use an arn:
+To avoid circular dependencies, where you need to use an arn:
 
 - Avoid `!Ref`
 - Avoid `!Sub {sub.arn}`
 - Avoid `DependsOn`
-
 - Just enter the arn directly, e.g.
   - `FunctionName: ${DeploymentName}-${Env}-ConfigExporter`
   - `Function: !Sub arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${DeploymentName}-${Env}-ConfigExporter`

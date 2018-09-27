@@ -106,7 +106,6 @@ Each system generated from a CloudFormation template is known as a **stack**. Ea
 
 - [Use this list of env variables](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/pseudo-parameter-reference.html)
 - You don't need to use `!Join` use `!Sub` as it's less gross
-- Give lambdas function names and make them kebab case, i.e. `kebab-case`
 
 ### Circular Dependencies
 

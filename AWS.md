@@ -113,6 +113,6 @@ To avoid circular dependencies, where you need to use an arn:
 - Avoid `!Ref`
 - Avoid `!Sub {sub.arn}`
 - Avoid `DependsOn`
-- Just enter the arn directly, e.g.
+- Enter the arn directly ([use the appropriate arn structure](https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html)), e.g.
   - `FunctionName: ${DeploymentName}-${Env}-ConfigExporter`
   - `Function: !Sub arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${DeploymentName}-${Env}-ConfigExporter`

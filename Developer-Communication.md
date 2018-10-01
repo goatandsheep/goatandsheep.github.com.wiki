@@ -1,0 +1,8 @@
+These are some tips that will help you better communicate with your peers:
+
+* If you're expected to do something and there's an issue, tell the people who assigned you the task right away that there's an issue and that you're dealing with it.
+* If you work in a shared office and want to ask peers a question:
+    * Write down the question on paper
+    * Walk to them and ask them if they're available to chat
+    * If they're not, walk to your desk and e-mail them the question and your availability window
+* Different peers have different preferred methods of communication, so try multiple initially and figure out which works best, but generally people prefer more engaging methods, such as a scheduled one-on-one meeting / call

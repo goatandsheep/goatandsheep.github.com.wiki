@@ -1,6 +1,8 @@
 These are some tips that will help you better communicate with your peers:
 
 * If you're expected to do something and there's an issue, tell the people who assigned you the task right away that there's an issue and that you're dealing with it.
+* When you're asked to do something, make sure all the details are outlined in a transparent way such that anyone can access it at any time
+* When a team is given shared responsibility, you need to ensure other team members get their roles done or you're also liable
 * If you work in a shared office and want to ask peers a question:
     * Write down the question on paper
     * Walk to them and ask them if they're available to chat

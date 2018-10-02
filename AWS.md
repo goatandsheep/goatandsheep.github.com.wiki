@@ -117,3 +117,4 @@ Where you need to use an arn:
 - Enter the arn directly ([use the appropriate arn structure](https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html)) by copying the string from where you declared the name of the resource, e.g.
   - `FunctionName: ${DeploymentName}-${Env}-config-exporter`
   - `Function: !Sub arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${DeploymentName}-${Env}-config-exporter`
+- If a resource is triggering a lambda, you must have a `AWS::Lambda::Permission` resource where the resource is the `SourceArn`

@@ -31,6 +31,10 @@ Initially: `npm install -g serverless`
 
 Setup: `serverless create -t <template-name>`, e.g. `serverless create -t aws-nodejs`
 
+## S3
+
+Number of requests per second is 100 concurrent sessions only
+
 ## AppSync
 
 > Serverless GraphQL interface to database, such as DynamoDB
@@ -43,11 +47,24 @@ Note: subscriptions only subscribe to internal mutations. To subscribe to Dynamo
 
 ## Cognito
 
-Managed login. Each application can use a separate user pool to authorize your users.
+Two parts:
+
+* User pools: managed login. Each application can use a separate user pool to authorize your users.
+* Federated Identity Pool: ability to give OAuth and User Pool users IAM roles
+
+### User Pools
 
 After you create your user pool, you cannot modify the attributes you've initially selected. To add more, you need to add a custom attribute. To reference custom attributes, you must prefix the name of your attribute with `custom:`. For example, if there is an attribute named `location`. You will reference it under `user.attributes[custom:location]`.
 
 If you have an API that needs to access resources protected by Cognito User Pools, you need to [do something funky](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-enable-cognito-user-pool.html).
+
+### Federated Identity Pools
+
+You can give your users access to anything you want them to be able to access. You control the access by whitelisting the actions the role can do.
+
+It comes with an unauth and auth role. I usually give my unauth role nothing.
+
+One thing that this is useful for is modifying S3 files directly through Amplify.
 
 ## Amplify
 
@@ -94,6 +111,52 @@ If you're dynamically getting the bucket name and cloudfront distributionId from
 "sync": "aws s3 sync dist $(shx grep \"aws_content_delivery_bucket:\" ./src/aws-exports.js | sed \"s/  aws_content_delivery_bucket: \\'\\(.*\\)\\'\\,/s3:\\/\\/\\1/\") --cache-control private,max-age=172800 --delete",
 "publish": "npm run build && npm run sync && npm run purge"
 }
+```
+
+### Storage
+
+I don't recommend using this for user data storage, but you can give all logged in users access to a particular bucket by restricting it to the federated auth role and using the following request:
+
+```javascript
+Amplify.Storage.put(this.src, this.value, {
+          customPrefix: { public: '' },
+          track: true,
+          level: 'public',
+        })
+```
+
+As you can see:
+
+* `this.src` is the path not including the bucket name
+* `this.value` is the binary / text you want to use
+
+GET access is trickier because Storage.get just gives a signed URL, which you use to fetch the file.
+
+```javascript
+        Amplify.Storage.get(this.src, {
+          customPrefix: { public: '' },
+          expires: 30,
+          track: true,
+          level: 'public',
+        })
+          .then((signed) => {
+            const req = new Request(signed, { mode: 'cors' });
+            fetch(req)
+              .then((response) => {
+                if (response.ok) {
+                  const responseX = response.clone();
+                  responseX.text().then((value) => {
+                    console.log(value);
+                  });
+                  return response.blob();
+                }
+                throw new Error(`${response.status}: ${response.statusText}`);
+              })
+              .then(blob => URL.createObjectURL(blob))
+              .then(url => console.log('url', url))
+              .catch(err => console.error(err));
+          })
+          .catch(err => console.error(err));
 ```
 
 ## CloudFormation

@@ -52,6 +52,15 @@ A tip for merging is to use `origin/branchB` instead of `branchB` because be def
 
 `git merge -X theirs branchB`
 
+### Merging from another repo
+
+1. Add the other repo as a remote: `git remote add <nickname for secondary remote, use a single word> <remote location>`, e.g. for merging `https://github.com/bob/by` into your local `https://github.com/rob/by`, `git remote add bob https://github.com/bob/by`.
+2. `git remote update`
+3. Checkout into `<new-remote>/<branch>` and pull
+4. Checkout into local `<branch>`
+5. `git merge `<new-remote>/<branch>`
+6. Fix conflicts and push!
+
 ## Processes
 
 ### Hot fix

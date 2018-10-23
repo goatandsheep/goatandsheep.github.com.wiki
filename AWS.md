@@ -159,6 +159,16 @@ GET access is trickier because Storage.get just gives a signed URL, which you us
           .catch(err => console.error(err));
 ```
 
+## API Gateway
+
+> An HTTP proxy that allows for custom auth rules
+
+I like API Gateway because I specify which roles can access it.
+
+### Models
+
+> The outline of all the inputs for an API should be
+
 ## CloudFormation
 
 > The template of a system

@@ -169,6 +169,37 @@ I like API Gateway because I specify which roles can access it.
 
 > The outline of all the inputs for an API should be
 
+
+### Secrets Manager
+
+> Secure secrets manager
+
+* infinite entries
+* $0.40 per month per secret
+* Whitelist roles to access it
+* Secured with KMS
+* Accessible through API
+
+## Systems Manager
+
+> SyStems Manager (SSM) is a tool that gives you high level control of your app as will as utilities to help you
+
+### Parameter Store
+
+> Allows you to store small text across your account
+
+There are 3 types of inputs:
+
+* **String**: basic string
+* **StringList**: comma-separated String of inputs. Think raw CSV
+* **SecureString**: which actually encrypts your text with KMS. That means you get most of the advantages of Secrets Manager with a couple restrictions.
+
+#### Tips
+
+* Free, but 20 entries max
+* Keeps a history of previous values
+* Only accessible to the user, i.e. no roles
+
 ## CloudFormation
 
 > The template of a system

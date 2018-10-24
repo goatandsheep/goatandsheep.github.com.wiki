@@ -200,6 +200,12 @@ There are 3 types of inputs:
 * Keeps a history of previous values
 * Only accessible to the user, i.e. no roles
 
+## Pinpoint
+
+> Events between Amazon and your web clients
+
+Analytics
+
 ## CloudFormation
 
 > The template of a system

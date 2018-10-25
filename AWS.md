@@ -19,6 +19,10 @@ aws-access-key-id: <access-id>
 aws_secret_access_key: <access-key>
 ```
 
+## IAM Roles
+
+* `passRole`: gives role to the next service it uses
+
 ## Elastic Beanstalk
 
 * `brew install awsebcli`

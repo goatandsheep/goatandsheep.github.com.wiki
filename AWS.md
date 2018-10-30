@@ -173,8 +173,13 @@ I like API Gateway because I specify which roles can access it.
 
 > The outline of all the inputs for an API should be
 
+### Hints
 
-### Secrets Manager
+* Make sure to deploy (under Resources/Actions) your API to confirm your changes
+* If only using GET, PUT, HEAD, don't put an Authorizor nor CORS on OPTIONS
+* Be careful as you must reset your CORS config every time you try to change it
+
+## Secrets Manager
 
 > Secure secrets manager
 

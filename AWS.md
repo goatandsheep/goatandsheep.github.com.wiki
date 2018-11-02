@@ -208,6 +208,7 @@ There are 3 types of inputs:
 * Free, but 20 entries max
 * Keeps a history of previous values
 * Only accessible to the user, i.e. no roles
+* The console converts newline into space. Use the sdk or cli
 
 ## Pinpoint
 

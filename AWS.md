@@ -35,6 +35,20 @@ Initially: `npm install -g serverless`
 
 Setup: `serverless create -t <template-name>`, e.g. `serverless create -t aws-nodejs`
 
+If outputting to API Gateway, use the following for your callback:
+
+```javascript
+return callback(undefined, {
+    statusCode: 200,
+    headers: {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Credentials": true,
+      "Access-Control-Allow-Headers": "Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token"
+    },
+    body: JSON.stringify(response)
+  });
+```
+
 ## S3
 
 Number of requests per second is 100 concurrent sessions only

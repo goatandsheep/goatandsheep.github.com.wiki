@@ -23,3 +23,7 @@ document.addEventListener('keydown', (event) => {
     console.log(caps);
 });
 ```
+
+## CORS
+
+* `Access-Control-Allow-Headers`: wildcard is not acceptable input

@@ -18,7 +18,8 @@ Focus:
 
 ### Cookies
 
-When testing: disable `HttpOnly`
+* When testing: disable `HttpOnly`
+* `path=/`: there's an imaginary wildcard symbol at the end
 
 ## Caps lock detection:
 

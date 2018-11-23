@@ -19,6 +19,8 @@ aws-access-key-id: <access-id>
 aws_secret_access_key: <access-key>
 ```
 
+When running commands, use `AWS_PROFILE=name-of-account` before it, e.g. `AWS_PROFILE=goatandsheep aws s3 sync * s3://sample-bucket`
+
 ## IAM Roles
 
 * `passRole`: gives role to the next service it uses

@@ -7,8 +7,8 @@ The easiest way to use the AWS CLI without running into permissions issues is to
 
 ```
 [name-of-account]
-aws-access-key-id: <access-id>
-aws_secret_access_key: <access-key>
+aws-access-key-id: <ssh-id>
+aws_secret_access_key: <ssh-key>
 ```
 
 3. Open your `~/.aws/config` file in vim and add:

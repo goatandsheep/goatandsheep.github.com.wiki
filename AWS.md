@@ -21,6 +21,13 @@ aws_secret_access_key: <access-key>
 
 When running commands, use `AWS_PROFILE=name-of-account` before it, e.g. `AWS_PROFILE=goatandsheep aws s3 sync * s3://sample-bucket`
 
+4. Reset git config:
+
+```bash
+git config --global credential.helper '!aws codecommit credential-helper $@'
+git config --global credential.UseHttpPath true 
+```
+
 ## IAM Roles
 
 * `passRole`: gives role to the next service it uses

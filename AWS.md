@@ -23,7 +23,7 @@ When running commands, use `AWS_PROFILE=name-of-account` before it, e.g. `AWS_PR
 
 4. Add the SSH key
 
-Add the SSH key to your `~/.ssh/config`
+Add the SSH key to your `~/.ssh/config` like [this](https://gist.github.com/justinpawela/3a7056cd592d688425e59de2ef6f1da0)
 
 5. Reset git config:
 

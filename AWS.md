@@ -28,7 +28,7 @@ Add the SSH key to your `~/.ssh/config` like [this](https://gist.github.com/just
 5. Reset git config:
 
 ```bash
-git config --global credential.helper '!aws codecommit credential-helper $@'
+git config --global credential.helper '!aws codecommit AWS_PROFILE $@'
 git config --global credential.UseHttpPath true 
 ```
 

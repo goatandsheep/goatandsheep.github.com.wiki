@@ -207,7 +207,7 @@ I like API Gateway because I specify which roles can access it.
 * Be careful as you must reset your CORS config every time you try to change it
 * If you're using a Lambda proxy, make sure you also add CORS headers to your response
 * If you don't add CORS headers to your 4xx errors in Gateway responses, your errors will give problems
-* Resource Policy by default Allows everything. Once you put in a policy, it's specific
+* [Resource Policy](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-authorization-flow.html) is tricky because it is allow all for certain defaults, and some it's not.
 
 ## Secrets Manager
 

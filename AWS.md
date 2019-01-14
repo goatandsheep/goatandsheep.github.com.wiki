@@ -206,6 +206,7 @@ I like API Gateway because I specify which roles can access it.
 * If only using GET, PUT, HEAD, don't put an Authorizor nor CORS on OPTIONS
 * Be careful as you must reset your CORS config every time you try to change it
 * If you're using a Lambda proxy, make sure you also add CORS headers to your response
+* If you don't add CORS headers to your 4xx errors in Gateway responses, your errors will give problems
 
 ## Secrets Manager
 

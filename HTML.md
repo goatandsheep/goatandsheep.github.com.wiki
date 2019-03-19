@@ -21,3 +21,7 @@ Document Object Model
 2. Blur
 3. Convert image to Base64
 4. WIP
+
+## Custom components
+
+* [Easy star ratings](https://css-tricks.com/star-ratings/)

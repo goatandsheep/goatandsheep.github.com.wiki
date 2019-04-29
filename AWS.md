@@ -3,10 +3,10 @@
 The easiest way to use the AWS CLI without running into permissions issues is to add your secret access key to your `~/.aws/credentials` file.
 
 1. If you have forgotten your `aws-access-key-id` and `aws_secret_access_key`, click your name, click `My Security Credentials` > `Users` > click on `<your user name>` > `Security Credentials` > Scroll down to `Access Keys`. Create a new one and deactivate the old one.
-2. Open your `~/.aws/credentials` file in vim and add:
+2. Open your `~/.aws/credentials` file in vim, think of a relevant nickname and add:
 
 ```
-[name-of-account]
+[nickname-of-account]
 aws-access-key-id: <ssh-id>
 aws_secret_access_key: <ssh-key>
 ```
@@ -14,12 +14,12 @@ aws_secret_access_key: <ssh-key>
 3. Open your `~/.aws/config` file in vim and add:
 
 ```
-[profile name-of-account]
+[profile nickname-of-account]
 aws-access-key-id: <access-id>
 aws_secret_access_key: <access-key>
 ```
 
-When running commands, use `AWS_PROFILE=name-of-account` before it, e.g. `AWS_PROFILE=goatandsheep aws s3 sync * s3://sample-bucket`
+When running commands, use `AWS_PROFILE=nickname-of-account` before it, e.g. `AWS_PROFILE=goatandsheep aws s3 sync * s3://sample-bucket`
 
 4. Add the SSH key
 

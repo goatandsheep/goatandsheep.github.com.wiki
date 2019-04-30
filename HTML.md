@@ -20,6 +20,15 @@ Document Object Model
 3. Convert image to Base64
 4. WIP
 
+## UX
+
+### Inputs
+
+* `label`: Name of field
+* `name`: attribute name for response object
+* `placeholder`: use an example or show default value
+* `title`: descriptions and restrictions on your input. Display under the input
+
 ## Custom components
 
 * [Easy star ratings](https://css-tricks.com/star-ratings/)

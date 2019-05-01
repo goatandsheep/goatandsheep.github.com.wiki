@@ -5,10 +5,12 @@ Have prod + dev versions
 - maps
 - etc.
 
-```
+```javascript
+{
 mode: "production",
 devtool: false,
 [//mode](https://mode/): "development",
-[//devtool](https://devtool/): "sourcemap",
+[//devtool](https://devtool/): "sourcemap"
+}
 ```
 

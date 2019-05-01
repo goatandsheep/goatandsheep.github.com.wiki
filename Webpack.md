@@ -9,8 +9,8 @@ Have prod + dev versions
 {
 mode: "production",
 devtool: false,
-[//mode](https://mode/): "development",
-[//devtool](https://devtool/): "sourcemap"
+//[mode](https://mode/): "development",
+//[devtool](https://devtool/): "sourcemap"
 }
 ```
 

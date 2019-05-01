@@ -268,3 +268,14 @@ Where you need to use an arn:
   - `FunctionName: ${DeploymentName}-${Env}-config-exporter`
   - `Function: !Sub arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${DeploymentName}-${Env}-config-exporter`
 - If a resource is triggering a lambda, you must have a `AWS::Lambda::Permission` resource where the resource is the `SourceArn`
+
+## Bastion
+
+> Setting up a remote Windows bastion instance on EC2 can be tricky, but isn't impossible
+
+1. Install something to access the desktop, e.g. [Microsoft Remote Desktop](https://itunes.apple.com/us/app/microsoft-remote-desktop-10/id1295203466)
+2. connect
+3. enter windows password
+4. give pem file
+5. will give admin pass
+6. remote desktop file / ip / dns name

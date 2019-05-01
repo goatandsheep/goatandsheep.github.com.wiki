@@ -6,10 +6,9 @@ Have prod + dev versions
 - etc.
 
 ```
-mode: "production",  
-```
-
+mode: "production",
 devtool: false,
 [//mode](https://mode/): "development",
 [//devtool](https://devtool/): "sourcemap",
+```
 

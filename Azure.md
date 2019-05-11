@@ -11,7 +11,8 @@
 
 ## Pipelines
 
-The simple process of copying your build from the pipeline into Storage is not available
+* Builds are very easy to setup
+* The simple process of copying your build from the pipeline into Storage is not available
 
 ## App Service
 

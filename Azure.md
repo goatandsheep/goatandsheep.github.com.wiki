@@ -9,10 +9,11 @@
 
 * Deployment
 
-## Pipelines
+## DevOps
 
 * Builds are very easy to setup
 * The simple process of copying your build from the pipeline into Storage is not available
+* No location settings available, make it difficult to configure
 
 ## App Service
 

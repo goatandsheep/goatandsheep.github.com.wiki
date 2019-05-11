@@ -9,6 +9,10 @@
 
 * Deployment
 
+## Pipelines
+
+The simple process of copying your build from the pipeline into Storage is not available
+
 ## App Service
 
 They encourage a poor practice of deploying a front end onto an expensive VM, whereas it's cheaper to host on storage and attach a CDN.

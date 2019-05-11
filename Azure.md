@@ -1,5 +1,12 @@
 ## CLI
 
+`brew install`
+
+## Authorization
+
+* Always asks if you want to stay signed in
+* Many types of subscriptions makes it confusing
+
 ## Coming from AWS
 
 * Event Grid: SNS

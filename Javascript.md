@@ -68,6 +68,24 @@ function add({ a = 0, b = 0}) {
 
 - `promise.resolve(<Promise or value or function>)`
 
+### Promisify
+
+```javascript
+promisified(inputs: any): Promise<any> {
+
+  return new Promise((resolve, reject) => {
+    const cb = (err, result) => {
+      if (err) {
+        reject(err)
+      }
+      resolve(result)
+    }
+    
+    cb_funk(inputs, cb)
+  });
+}
+```
+
 ## Closures
 
 ### Memory Location

@@ -22,12 +22,16 @@ Document Object Model
 
 ## UX
 
+* Show form fields that have been modified
+* Use content placeholders
+
 ### Inputs
 
 * `label`: Name of field
 * `name`: attribute name for response object
 * `placeholder`: use an example or show default value
 * `title`: descriptions and restrictions on your input. Display under the input
+
 
 ## Custom components
 

@@ -5,3 +5,5 @@ Multi-stage Docker: you always use the container of the final stage, but you can
 Docker compose: for multiple images
 
 Docker run environment: `-e var=val`
+
+Or take it from .env: `--env-file`

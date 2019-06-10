@@ -6,4 +6,4 @@ Docker compose: for multiple images
 
 Docker run environment: `-e var=val`
 
-Or take it from .env: `--env-file`
+Or take it from file, like a `.env`: `--env-file filename`

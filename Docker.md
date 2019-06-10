@@ -1,0 +1,1 @@
+Clear your broken images here: `docker rmi $(docker images | grep '^<none>' | awk '{print $3}')`

@@ -33,3 +33,7 @@ document.addEventListener('keydown', (event) => {
 ## CORS
 
 * `Access-Control-Allow-Headers`: wildcard is not acceptable input
+
+## Icons
+
+https://www.favicon-generator.org/

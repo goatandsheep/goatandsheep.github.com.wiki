@@ -2,5 +2,6 @@
 
 > Create a zip file out of one or more files
 
-* Default: `zip <name of zip> <name of file>`
-* `-r <folder> <name of dir`
+* Default: `zip <name of zip>.zip <name of file>`
+* Folder: `-r <folder>.zip <name of dir`
+* Removes MacOS resource files: `-X`

@@ -25,7 +25,20 @@ When running commands, use `AWS_PROFILE=nickname-of-account` before it, e.g. `AW
 
 Add the SSH key to your `~/.ssh/config` like [this](https://gist.github.com/justinpawela/3a7056cd592d688425e59de2ef6f1da0)
 
-5. Reset git config:
+5. Add user to hosts
+
+Open `vi ~/.ssh/config`
+
+```
+Host goatandsheep
+        Hostname git-codecommit.us-east-1.amazonaws.com
+        User APKAxxxxxxxxxxxxxxxx
+        IdentityFile ~/.ssh/id_rsa
+```
+
+This can be tested by going `git clone ssh://goatandsheep/v1/repos/whatever`
+
+6. Reset git config:
 
 ```bash
 git config --global credential.helper '!aws codecommit AWS_PROFILE $@'

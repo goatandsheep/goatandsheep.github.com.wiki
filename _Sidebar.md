@@ -1,3 +1,3 @@
-# Many thanks to suggestions from
+**Many thanks to suggestions from**
 
 * [smashedtoatoms](https://github.com/smashedtoatoms/)

@@ -8,3 +8,4 @@ These are some tips that will help you better communicate with your peers:
     * Walk to them and ask them if they're available to chat
     * If they're not, walk to your desk and e-mail them the question and your availability window
 * Different peers have different preferred methods of communication, so try multiple initially and figure out which works best, but generally people prefer more engaging methods, such as a scheduled one-on-one meeting / call
+* Think: what is a realistic goal within this week?

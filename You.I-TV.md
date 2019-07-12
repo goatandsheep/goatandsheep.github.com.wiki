@@ -40,6 +40,21 @@ However, if you want a single-codebase-fits-all solution, Youi.TV doesn't have a
   - Copy and make a new page
   - Modify navigation bar to include button (easy enough)
 
+## Regular React Native
+
+> How to start a project, ignoring After Effects
+
+1. Download [Auryn](https://github.com/YOU-i-Labs/Auryn)
+2. Just keep it for reference as it is very complete
+3. Clone [this sample project](https://github.com/AndreiCalazans/YouiTestApp). It's barebones, but it works.
+
+## Building an existing project
+
+1. Start your react native server
+2. Generate the raw platform code
+3. Build the platform code
+4. Run the app
+
 ## Errors:
 
 - The current CMakeCache.txt directory /youi/build/osx/CMakeCache.txt is different than the directory /build/osx where CMakeCache.txt was created

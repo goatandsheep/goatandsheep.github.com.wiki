@@ -33,6 +33,7 @@ document.addEventListener('keydown', (event) => {
 ## CORS
 
 * `Access-Control-Allow-Headers`: wildcard is not acceptable input
+* OPTIONS / [Pre-flight requests](https://dev.to/effingkay/cors-preflighted-requests--options-method-3024)
 
 ## Icons
 

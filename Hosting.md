@@ -8,3 +8,4 @@ The best hosting really depends on what you want.
 2. Use Ubuntu
 3. [set up lubuntu-desktop as GUI](https://www.vultr.com/docs/installing-gui-environment-lubuntu-desktop-on-ubuntu-17-04-server)
 4. [OpenVPN](https://computingforgeeks.com/easy-way-to-install-and-configure-openvpn-server-on-ubuntu-18-04-ubuntu-16-04/): only one device, not most secure but easy to access
+4. [Plex](https://support.plex.tv/articles/200288586-installation/)

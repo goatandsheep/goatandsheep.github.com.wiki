@@ -11,6 +11,8 @@ aws-access-key-id: <ssh-id>
 aws_secret_access_key: <ssh-key>
 ```
 
+Make sure to also set a `[default]` value
+
 3. Open your `~/.aws/config` file in vim and add:
 
 ```

@@ -45,6 +45,10 @@ git config --global credential.helper '!aws codecommit AWS_PROFILE $@'
 git config --global credential.UseHttpPath true 
 ```
 
+### Tips
+
+* [Secure local keys with LastPass](https://paulgalow.com/securing-aws-credentials-macos-lastpass)
+
 ## IAM Roles
 
 * `passRole`: gives role to the next service it uses

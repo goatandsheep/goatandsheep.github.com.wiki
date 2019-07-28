@@ -38,6 +38,8 @@ Host goatandsheep
         IdentityFile ~/.ssh/id_rsa
 ```
 
+Note: the user is your CodeCommit / SSH credential, not your user config
+
 This can be tested by going `git clone ssh://goatandsheep/v1/repos/whatever`
 
 6. Reset git config:

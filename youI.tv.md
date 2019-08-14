@@ -17,7 +17,7 @@ However, if you want a single-codebase-fits-all solution, Youi.TV doesn't have a
 ## Setting up the Youi.TV framework
 
 1. After installing the basic engine, we tried looking at `create-youi-react-native-app`, but were disappointed with an app with deprecated dependencies. The recommendation is to start with Auryn. Auryn also has a better proportion of vanilla RN code.
-   1. Make sure you find out what version of CMake works with your version of youi-tv before blindly installing cmake from `brew`. then find the right version of brew [here](https://github.com/Homebrew/homebrew-cask/commits/master/Casks/cmake.rb) and at that commit, do `brew cask install <whatever>/Casks/cmake.rb`
+   1. Make sure you find out what version of CMake works with your version of youi-tv before blindly installing cmake from `brew`. then find the right version of brew [here](https://github.com/Homebrew/homebrew-cask/commits/master/Casks/cmake.rb) and at that commit, do `brew cask install https://raw.githubusercontent.com/Homebrew/homebrew-cask/<commit-hash>/Casks/cmake.rb`
 2. `index.youi.js` is equivalent to `App.jsx`
    1. This is problematic for react native app helpers like Expo because they expect the top level file to be `.jsx` or `.tsx`.
 3. Component support:

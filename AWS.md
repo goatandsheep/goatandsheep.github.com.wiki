@@ -7,8 +7,8 @@ The easiest way to use the AWS CLI without running into permissions issues is to
 
 ```
 [nickname-of-account]
-aws_access_key_id: <ssh-id>
-aws_secret_access_key: <ssh-key>
+aws_access_key_id=<ssh-id>
+aws_secret_access_key=<ssh-key>
 ```
 
 Make sure to also set a `[default]` value
@@ -17,8 +17,8 @@ Make sure to also set a `[default]` value
 
 ```
 [profile nickname-of-account]
-aws_access_key_id: <access-id>
-aws_secret_access_key: <access-key>
+aws_access_key_id=<access-id>
+aws_secret_access_key=<access-key>
 ```
 
 When running commands, use `AWS_PROFILE=nickname-of-account` before it, e.g. `AWS_PROFILE=goatandsheep aws s3 sync * s3://sample-bucket`

@@ -17,17 +17,15 @@ Make sure to also set a `[default]` value
 
 ```
 [profile nickname-of-account]
-aws_access_key_id=<access-id>
-aws_secret_access_key=<access-key>
+region=us-east-1
+output=json
 ```
 
 When running commands, use `AWS_PROFILE=nickname-of-account` before it, e.g. `AWS_PROFILE=goatandsheep aws s3 sync * s3://sample-bucket`
 
-4. Add the SSH key
+4. Add the SSH ID to your hosts
 
 Add the SSH key to your `~/.ssh/config` like [this](https://gist.github.com/justinpawela/3a7056cd592d688425e59de2ef6f1da0)
-
-5. Add user to hosts
 
 Open `vi ~/.ssh/config`
 

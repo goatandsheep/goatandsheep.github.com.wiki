@@ -17,7 +17,7 @@ Make sure to also set a `[default]` value
 
 ```
 [profile nickname-of-account]
-aws-access-key-id: <access-id>
+aws_access_key_id: <access-id>
 aws_secret_access_key: <access-key>
 ```
 

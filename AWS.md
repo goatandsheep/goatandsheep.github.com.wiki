@@ -7,7 +7,7 @@ The easiest way to use the AWS CLI without running into permissions issues is to
 
 ```
 [nickname-of-account]
-aws-access-key-id: <ssh-id>
+aws_access_key_id: <ssh-id>
 aws_secret_access_key: <ssh-key>
 ```
 

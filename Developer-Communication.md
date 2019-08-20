@@ -9,3 +9,4 @@ These are some tips that will help you better communicate with your peers:
     * If they're not, walk to your desk and e-mail them the question and your availability window
 * Different peers have different preferred methods of communication, so try multiple initially and figure out which works best, but generally people prefer more engaging methods, such as a scheduled one-on-one meeting / call
 * Think: what is a realistic goal within this week?
+* Make sure you create tickets in your issue tracker as soon as you learn about scope changes so people who depend on you can plan accordingly. For example, if you're doing UI development and designers add a feature to the mockup, don't wait to get to that topic. Write the tickets write away so back end developer know exactly what data you need

@@ -10,6 +10,6 @@ While going through the technology, keep a document open and take notes. Some qu
 * What are some of the nuances about the technology you think everyone should know? Can you show an example?
 * What are some of the things you liked about the technology?
 * How easy was it to follow the documentation?
-* Does the community supplement the documentation's gaps? i.e. live chats, forums, StackOverflow, support, etc.
+* Does the community supplement the documentation's gaps? i.e. live chats, forums, StackOverflow, Github issues, support, etc.
 
 Always remember that blogs are meant to be personal recollections. Everyone has a different tone and style for their blogs and you should too!

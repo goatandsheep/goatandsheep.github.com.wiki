@@ -4,7 +4,7 @@ Blogs are generally framed in the perspective of a story. Set a goal for yoursel
 
 While going through the technology, keep a document open and take notes. Some questions you could ask yourself:
 
-* What are some things the technology reminds you of? Doesn't have to be technical. You could even use metaphors.
+* What are some things the technology reminds you of? Don't restrict yourself to other technologies. You could even use metaphors.
 * How does this compare to other similar technologies you've used? Was the technology best for the given context? What other contexts would it also be best for?
 * What are some problems you found along the way and how did you solve them?
 * What are some of the nuances about the technology you think everyone should know? Can you show an example?

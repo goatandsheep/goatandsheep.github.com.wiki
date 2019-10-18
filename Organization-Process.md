@@ -20,5 +20,5 @@ I've never been great at working at home because there are so many distractions.
 ## Health
 
 * Lots of water
-* Don't stay hungry
+* Never be hungry
 * Focus on fruit or protein snacks over carby or sugary snacks

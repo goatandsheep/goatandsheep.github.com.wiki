@@ -146,6 +146,12 @@ data() {
 }
 ```
 
+## Filters
+
+`<vue-comp :prop="'index' | jsonObj" />`
+
+sets the value of the prop to the value of `jsonObj` at `index`.
+
 ## Vuex
 
 > A central store of global information for your application

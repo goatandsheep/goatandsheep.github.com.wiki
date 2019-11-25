@@ -86,6 +86,19 @@ promisified(inputs: any): Promise<any> {
 }
 ```
 
+```javascript
+    runSyncAsAsync(func, input) {
+      return new Promise((resolve, reject) => {
+        try {
+          const result = func(input)
+          resolve(result || '')
+        } catch(err) {
+          reject(err)
+        }
+      });
+    }
+```
+
 ## Closures
 
 ### Memory Location

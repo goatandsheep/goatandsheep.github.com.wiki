@@ -38,3 +38,8 @@ document.addEventListener('keydown', (event) => {
 ## Icons
 
 https://www.favicon-generator.org/
+
+## Accessibility
+
+* governed by WCAG. See [WCAG quick reference guide](https://www.w3.org/WAI/WCAG21/quickref/)
+* [Accessibility statement generator](https://www.w3.org/WAI/planning/statements/generator/#create)

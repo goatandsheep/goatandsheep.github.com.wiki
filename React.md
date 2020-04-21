@@ -37,3 +37,4 @@ It should probably be in a separate tutorial, but Redux and React are like peas 
     - two equivalent calls will always have the same predictable response
     - Doesn't override the variable that is passed through it; sends new value
     - *redux functions must be pure*
+- avoid mutating your state arrays. Use higher order functions, like map

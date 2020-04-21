@@ -18,6 +18,11 @@ It should probably be in a separate tutorial, but Redux and React are like peas 
 * Actions: functions for state interactions that require additional logic. They don't modify the state directly, rather interacting with the reducers.
 * Subscriptions: takes a callback which is run when the state is changed
 
+## Types of Components
+
+* Container: stateful, connect to Redux, manage actions and data, no markup
+* Presentation: mostly markup, no state connections, really dumb, receive data through props
+
 ## Tips
 
 - render must render **one** element; put multiple elements inside a single `div` if necessary

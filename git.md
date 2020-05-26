@@ -42,7 +42,9 @@ Clone to server with self-signed certificate: `git config http.sslVerify "false"
 
 #### Clearing branches
 
-When you have branches with squashed merges, they don't always delete locally:
+When you have branches with squashed merges, they don't always delete locally.
+
+Powershell:
 
 `git for-each-ref --format '%(refname:short)' refs/heads --no-merged | ForEach-Object {git branch $_ -D}`
 

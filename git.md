@@ -42,7 +42,7 @@ Clone to server with self-signed certificate: `git config http.sslVerify "false"
 
 #### Clearing branches
 
-When you have branches with squashed merges, they don't always delete locally.
+When you have branches with squashed merges, prune doesn't always delete locally.
 
 Powershell:
 

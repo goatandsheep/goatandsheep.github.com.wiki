@@ -40,6 +40,12 @@ Clone to server with self-signed certificate: `git config http.sslVerify "false"
 2. Push forced deletion to `remote`: `git push origin -D <branch_name>` (`git push origin --delete --force <branch_name>`)
 3. `git branch -D <branch_name>`
 
+#### Clearing branches
+
+When you have branches with squashed merges, they don't always delete locally:
+
+`git for-each-ref --format '%(refname:short)' refs/heads --no-merged | ForEach-Object {git branch $_ -D}`
+
 ### Merging Changes from another branch
 
 A tip for merging is to use `origin/branchB` instead of `branchB` because be default it tries to merge the local copy of the branch, which may not have been updated. Alternatively, pull the most recent changes to branchB before merging.

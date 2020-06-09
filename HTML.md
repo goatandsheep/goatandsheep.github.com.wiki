@@ -36,3 +36,4 @@ Document Object Model
 ## Custom components
 
 * [Easy star ratings](https://css-tricks.com/star-ratings/)
+* If you're making a number or date picker and don't want the built-in styles, don't use `type="text"`, use `type="tel"`

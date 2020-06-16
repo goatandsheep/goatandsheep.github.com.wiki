@@ -46,7 +46,7 @@ When you have branches with squashed merges, prune doesn't always delete locally
 
 Powershell:
 
-`git for-each-ref --format '%(refname:short)' refs/heads --no-merged | ForEach-Object {git branch $_ -D}`
+`git branch -vv | Select-String -Pattern ": gone]" | % { $_.toString().Trim().Split(" ")[0]} | % {git branch -D $_}`
 
 ### Merging Changes from another branch
 

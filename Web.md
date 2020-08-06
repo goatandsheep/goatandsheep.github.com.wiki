@@ -45,3 +45,7 @@ https://www.favicon-generator.org/
 * [Accessibility statement generator](https://www.w3.org/WAI/planning/statements/generator/#create)
 * [WAI-ARIA](https://www.w3.org/WAI/standards-guidelines/aria/): for non-standard components. Rely on tags that define the state, name / label, and role
 * [WCAG roles](https://www.w3.org/WAI/EO/wiki/Role_definition_document) and [strategies](https://www.w3.org/WAI/EO/wiki/Role-Based_Decision_Tree#Picking_Primary_Ownership) for accessibility-focused organizations
+
+## Mobile issues
+
+* convert all types of quotes to one `str.replace(/[\u2018\u2019\u201B]/g, "'")` as iPhone uses smart quotes

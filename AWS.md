@@ -81,6 +81,10 @@ return callback(undefined, {
   });
 ```
 
+### Custom
+
+You can also just zip your project including your node_modules folder. Make sure it runs as a script.
+
 ## S3
 
 Number of requests per second is 100 concurrent sessions only

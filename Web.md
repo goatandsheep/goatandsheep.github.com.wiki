@@ -7,6 +7,8 @@ Focus:
 * focusin
 * focusout
 
+Note: iOS emits mouseout but not mouseleave nor blur and only when going from one focusable to another focusable. Local chrome doesn't emit mouseout nor mouseleave for tabs even in mobile responsive mode.
+
 ## Browser Storage
 
 * Cookies

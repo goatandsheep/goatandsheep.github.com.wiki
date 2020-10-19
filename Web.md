@@ -51,3 +51,4 @@ https://www.favicon-generator.org/
 ## Mobile issues
 
 * convert all types of quotes to one `str.replace(/[\u2018\u2019\u201B]/g, "'")` as iPhone uses smart quotes
+* if you want to prevent back button behaviour on iOS, use `onpageshow`

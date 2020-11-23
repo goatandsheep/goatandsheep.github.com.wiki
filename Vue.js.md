@@ -156,6 +156,22 @@ sets the value of the prop to the value of `jsonObj` at `index`.
 
 > A central store of global information for your application
 
+## Prettier
+
+```json
+{
+  "overrides": [
+    {
+      "files": "*.html",
+      "options": {
+        "parser": "vue"
+      }
+    }
+  ]
+}
+
+```
+
 ## Hints
 
 * For watchers, if you run special functions on changes, you don't want to run it when the initial value is set, so it's a good thing to sometimes only run the functions when an old value exists. If you have components that potentially modify data, put them underneath any components in the template that use it otherwise it won't be wired with the initial value

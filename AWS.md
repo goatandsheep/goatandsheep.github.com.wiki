@@ -318,3 +318,7 @@ Where you need to use an arn:
 10. start server
 11. CTRL-A
 12. CTRL-D
+
+update node https://computingforgeeks.com/how-to-install-nodejs-on-ubuntu-debian-linux-mint/
+
+unzip https://linuxize.com/post/how-to-unzip-files-in-linux/

@@ -302,3 +302,19 @@ Where you need to use an arn:
 4. give pem file
 5. will give admin pass
 6. remote desktop file / ip / dns name
+
+## EC2
+
+1. go to ec2 panel
+2. choose instance
+3. Connect
+4. ssh client
+5. MobaXTerm
+6. pull new changes
+7. `screen -ls`
+   1. write down number of process
+8. `screen -r <process-number>`
+9. `screen`
+10. start server
+11. CTRL-A
+12. CTRL-D

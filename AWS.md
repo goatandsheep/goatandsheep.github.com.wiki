@@ -322,3 +322,5 @@ Where you need to use an arn:
 update node https://computingforgeeks.com/how-to-install-nodejs-on-ubuntu-debian-linux-mint/
 
 unzip https://linuxize.com/post/how-to-unzip-files-in-linux/
+
+To use port 80 you'll probably need to use `root`, i.e. `sudo`

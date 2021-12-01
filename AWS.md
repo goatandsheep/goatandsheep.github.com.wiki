@@ -325,3 +325,6 @@ update node https://computingforgeeks.com/how-to-install-nodejs-on-ubuntu-debian
 unzip https://linuxize.com/post/how-to-unzip-files-in-linux/
 
 To use port 80 you'll probably need to use `root`, i.e. `sudo`
+
+if that fails:
+`sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080`

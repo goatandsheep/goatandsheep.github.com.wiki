@@ -318,6 +318,7 @@ Where you need to use an arn:
 10. start server
 11. CTRL-A
 12. CTRL-D
+13. exit (twice) to close a screen
 
 update node https://computingforgeeks.com/how-to-install-nodejs-on-ubuntu-debian-linux-mint/
 

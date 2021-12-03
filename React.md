@@ -47,6 +47,8 @@ It should probably be in a separate tutorial, but Redux and React are like peas 
 
 validation for inputs
 
+`checkPropTypes()`
+
 ## Redux
 
 * optional separate Javascript framework

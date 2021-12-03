@@ -39,6 +39,10 @@ It should probably be in a separate tutorial, but Redux and React are like peas 
     - *redux functions must be pure*
 - avoid mutating your state arrays. Use higher order functions, like map
 
+## Refs
+
+`this.ref.current.focus()`
+
 ## Redux
 
 * optional separate Javascript framework

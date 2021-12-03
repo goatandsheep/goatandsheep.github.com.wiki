@@ -49,6 +49,10 @@ validation for inputs
 
 `checkPropTypes()`
 
+## Hooks
+
+what do they do
+
 ## Redux
 
 * optional separate Javascript framework

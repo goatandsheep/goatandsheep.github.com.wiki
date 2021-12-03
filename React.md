@@ -43,6 +43,10 @@ It should probably be in a separate tutorial, but Redux and React are like peas 
 
 `this.ref.current.focus()`
 
+## Proptypes
+
+validation for inputs
+
 ## Redux
 
 * optional separate Javascript framework

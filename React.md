@@ -53,6 +53,10 @@ validation for inputs
 
 what do they do
 
+## Mixins
+
+how they work
+
 ## Redux
 
 * optional separate Javascript framework

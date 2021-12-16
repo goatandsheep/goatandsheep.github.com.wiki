@@ -9,6 +9,38 @@ There are two ways of accessing data:
 * Mustache syntax: `{{variable}}` - used when binding data inside template property or real HTML
 * `${variable}` - used when binding data anywhere else
 
+### Slots
+
+#### Component creation
+
+```html
+<template>
+<slot name="hi">optional default view</slot>
+</template>
+```
+
+#### Component usage
+
+```html
+<component>
+<template #hi v-slot:hi>
+stuff that goes into the slot for the component being used
+</template>
+</component>
+```
+
+#### Scoped slots
+
+Passing data from the parent (slot user) to the component. Bind to data in component
+
+```html
+<span>
+  <slot v-bind:user="user">
+    {{ user.lastName }}
+  </slot>
+</span>
+```
+
 ## Components
 
 ```javascript

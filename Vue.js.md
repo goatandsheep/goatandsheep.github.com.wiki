@@ -116,6 +116,12 @@ let app = new Vue({
 
 [Lazy loading](https://alexjoverm.github.io/2017/07/16/Lazy-load-in-Vue-using-Webpack-s-code-splitting/)
 
+Passing unlisted props to children:
+
+```html
+<input v-bind="$attrs" >
+```
+
 ## Props vs Data
 
 * `props` are bound from the parent and read-only within the child

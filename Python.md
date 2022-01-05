@@ -1,5 +1,7 @@
 To run anything on Python, you'll need to install Python. [Install Python here](https://www.python.org/getit/).
 
+`nonlocal x` / `global x`
+
 ## Frameworks
 
 * Django: lots of packages specifically for Django

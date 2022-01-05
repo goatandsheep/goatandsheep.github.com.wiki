@@ -2,6 +2,6 @@ Flutter is a UI rendering library for building mobile apps built with the langua
 
 Dependencies are in `pubspec.yaml`
 
-Part or generator files: `file.g.dart`
+Part or generator files or type generics: `file.g.dart`
 
 class with vs extends

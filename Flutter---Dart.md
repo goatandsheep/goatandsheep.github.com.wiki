@@ -12,6 +12,8 @@ Options:
 * Riverpod (Provider rewrite)
 * Bloc (state)
 
+Accessibility: `$ flutter run -d chrome --profile \ --dart-define=FLUTTER_WEB_DEBUG_SHOW_SEMANTICS=true`
+
 Resources:
 
 * https://dartpad.dev/?

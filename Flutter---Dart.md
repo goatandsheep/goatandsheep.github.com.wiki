@@ -16,3 +16,4 @@ Resources:
 
 * https://dartpad.dev/?
 * https://flutlab.io/
+* [Flutter YouTube](https://www.youtube.com/watch?v=rIaaH87z1-g)

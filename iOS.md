@@ -2,6 +2,8 @@ Make sure you have XCode installed, CocoaPods, and various other things.
 
 If having silicone issues:
 
+Run XCode under Rosetta
+
 1. cd ios
 2. `pod install`
 3. `pod update`

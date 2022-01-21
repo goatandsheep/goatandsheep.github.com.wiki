@@ -4,7 +4,15 @@ Dependencies are in `pubspec.yaml`
 
 Part or generator files or type generics: `file.g.dart`
 
-class with vs extends
+class:
+
+* with(mixin class): abstract class for reuse)
+* extends(class): inheritance
+* implements(interface); 
+
+interface:
+
+* extends(interface):
 
 Options:
 

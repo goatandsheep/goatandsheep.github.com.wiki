@@ -4,6 +4,17 @@ Dependencies are in `pubspec.yaml`
 
 Part or generator files or type generics: `file.g.dart`
 
+```dart
+/// class declaration
+class Person {
+  String name;
+  // constructor
+  Person({String inputName}){
+    this.name = inputName;
+  }
+}
+```
+
 class:
 
 * with(mixin class): abstract class for reuse)

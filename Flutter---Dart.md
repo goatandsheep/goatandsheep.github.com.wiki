@@ -14,15 +14,18 @@ interface:
 
 * extends(interface):
 
-Options:
+State management Options: https://docs.flutter.dev/development/data-and-backend/state-mgmt/options
 
 * Provider
 * Riverpod (Provider rewrite)
 * Bloc (state)
+* getX
 
 Accessibility: `$ flutter run -d chrome --profile \ --dart-define=FLUTTER_WEB_DEBUG_SHOW_SEMANTICS=true`
 
-Resources:
+Future
+
+## Resources
 
 * https://dartpad.dev/?
 * https://flutlab.io/

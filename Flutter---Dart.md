@@ -41,3 +41,5 @@ Future
 * https://dartpad.dev/?
 * https://flutlab.io/
 * [Flutter YouTube](https://www.youtube.com/watch?v=rIaaH87z1-g)
+* https://dev.to/alphamikle/why-should-you-use-isolates-in-flutter-1k5o
+* https://codewithandrea.com/articles/parse-large-json-dart-isolates/

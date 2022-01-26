@@ -36,7 +36,7 @@ Accessibility: `$ flutter run -d chrome --profile \ --dart-define=FLUTTER_WEB_DE
 
 Android
 
-flutter clean && flutter build appbundle --flavor prod --release
+`flutter clean && flutter build appbundle --flavor prod --release`
 
 Future
 

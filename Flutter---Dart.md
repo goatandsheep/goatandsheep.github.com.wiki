@@ -34,6 +34,10 @@ State management Options: https://docs.flutter.dev/development/data-and-backend/
 
 Accessibility: `$ flutter run -d chrome --profile \ --dart-define=FLUTTER_WEB_DEBUG_SHOW_SEMANTICS=true`
 
+Android
+
+flutter clean && flutter build appbundle --flavor prod --release
+
 Future
 
 ## Resources

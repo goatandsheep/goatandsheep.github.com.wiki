@@ -40,6 +40,8 @@ Android
 
 Future
 
+use `late` to identify variables being initialized later but need to have a different scope
+
 ## Resources
 
 * https://dartpad.dev/?

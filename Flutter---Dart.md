@@ -21,6 +21,8 @@ class:
 * extends(class): inheritance
 * implements(interface); 
 
+null safety: `value ?? fallback_value`
+
 interface:
 
 * extends(interface):

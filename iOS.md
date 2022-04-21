@@ -10,6 +10,7 @@ Run XCode under Rosetta
 
 If having silicon issues:
 
-1. `sudo arch -x86_64 gem install ffi`
-2. `arch -x86_64 pod repo update`
-3. `arch -x86_64 pod install`
+1. delete pods folder
+2. `sudo arch -x86_64 gem install ffi`
+3. `arch -x86_64 pod repo update`
+4. `arch -x86_64 pod install`

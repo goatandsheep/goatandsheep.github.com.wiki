@@ -44,7 +44,7 @@ Future
 
 use `late` to identify variables being initialized later but need to have a different scope
 
-Whenever using map, if you don't equate the map to a value, it does not iterate properly.
+Whenever using map, if you don't assign the map to a value, it does not iterate properly.
 
 ## Resources
 

@@ -46,6 +46,14 @@ use `late` to identify variables being initialized later but need to have a diff
 
 Whenever using map, if you don't assign the map to a value, it does not iterate properly.
 
+## Provider
+
+Consumers use state data and rerun the children every time the set providers change
+
+Consumers can watch multiple providers, such as `Consumer2<Provider1, Provider2>(context, provider1, provider2, child) {})`
+
+Selectors only rerun when very specific parts of a provider change
+
 ## Resources
 
 * https://dartpad.dev/?

@@ -54,6 +54,8 @@ Consumers can watch multiple providers, such as `Consumer2<Provider1, Provider2>
 
 Selectors only rerun when very specific parts of a provider change
 
+You cannot get the width of components during build. If you need to compute something based on size, such as scrolling a specific amount, use `WidgetsBinding.instance!.addPostFrameCallback((timestamp) {})`
+
 ## Resources
 
 * https://dartpad.dev/?

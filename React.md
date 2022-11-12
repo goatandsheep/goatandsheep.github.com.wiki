@@ -68,12 +68,16 @@ useEffect(() => {
 
 ```javascript
 const [value, setValue] = useState("default")
+const [v, setV] = useState(() => int(0))
 setValue("newValue")        // value set
 setValue(prev => prev + 1)  // function set
 ```
-Use function set whenever you need to reference the previous version otherwise it can cause problems.
+Use function set whenever you need to reference the previous version otherwise it can cause problems. You can also use function set for partial modification
 
-You can also set your default value with function version `const [v, setV] = useState(() => int(0))`
+```javascript
+const [value, setValue] = useState({ count: 0, position: 'right' })
+setValue(prev => { count: prev.count + 1 })
+```
 
 `useRef`: similar to `useState` but it does not cause component to re-render when it gets changed. It is a fancy way of letting you update the value, without the renderer knowing because it hides the value in an object `{ current: "value" }`. Good for storing element references
 

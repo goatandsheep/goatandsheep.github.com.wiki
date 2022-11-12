@@ -73,6 +73,8 @@ setValue(prev => prev + 1)  // function set
 ```
 Use function set whenever you need to reference the previous version otherwise it can cause problems.
 
+You can also set your default value with function version `const [v, setV] = useState(() => int(0))`
+
 `useRef`: similar to `useState` but it does not cause component to re-render when it gets changed. It is a fancy way of letting you update the value, without the renderer knowing because it hides the value in an object `{ current: "value" }`. Good for storing element references
 
 To update an array in hooks, map and replace the item in the array

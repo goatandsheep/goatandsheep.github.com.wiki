@@ -76,7 +76,7 @@ Use function set whenever you need to reference the previous version otherwise i
 
 ```javascript
 const [value, setValue] = useState({ count: 0, position: 'right' })
-setValue(prev => { count: prev.count + 1 })
+setValue(prev => { ...prev, count: prev.count + 1 })
 ```
 
 `useRef`: similar to `useState` but it does not cause component to re-render when it gets changed. It is a fancy way of letting you update the value, without the renderer knowing because it hides the value in an object `{ current: "value" }`. Good for storing element references

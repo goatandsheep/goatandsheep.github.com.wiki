@@ -57,7 +57,17 @@ what do they do
 
 `useEffect`: 
 
-To update an array in hooks, replace the item in the array
+To update an array in hooks, map and replace the item in the array
+
+```javascript
+    const newItems = items.map((i) => {
+      if (i.id === recipeId) {
+        i.value = "newvalue"
+        return i
+      } else return i
+    })
+setItems(newItems)
+```
 
 ## Mixins
 

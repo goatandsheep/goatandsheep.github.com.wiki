@@ -55,7 +55,14 @@ validation for inputs
 
 what do they do
 
-`useEffect`: 
+`useEffect`: run some stuff after mount or prop update
+
+second parameter is 
+```javascript
+useEffect(() => {
+  //
+}, [count]); // Only re-run the effect if count changes
+```
 
 To update an array in hooks, map and replace the item in the array
 

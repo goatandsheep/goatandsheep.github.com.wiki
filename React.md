@@ -55,6 +55,10 @@ validation for inputs
 
 what do they do
 
+`useEffect`: 
+
+To update an array in hooks, replace the item in the array
+
 ## Mixins
 
 how they work

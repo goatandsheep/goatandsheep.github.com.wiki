@@ -61,7 +61,7 @@ second parameter is
 ```javascript
 useEffect(() => {
   //
-}, [count]); // Only re-run the effect if count changes
+}, [count]); // Only re-run the effect if dependency array changes
 ```
 
 `useState`: save value between renders

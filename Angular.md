@@ -1,5 +1,3 @@
-Start learning [here](https://angularclass.github.io/angular2-webpack-starter/). Note: this is trying to be for the latest version of Angular, Angular 4.
-
 * [routes](https://blog.thoughtram.io/angular/2016/06/14/routing-in-angular-2-revisited.html)
 * **[Services](https://angular.io/docs/ts/latest/tutorial/toh-pt4.html)**: changing attributes of components dynamically
 

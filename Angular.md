@@ -26,6 +26,10 @@
 
 Putting square brackets around an attribute name, to the left of the equal sign (=), makes it the target of a property binding expression. You must declare a target binding property to be an input property. Otherwise, Angular rejects the binding and throws an error.
 
+`<fa-icon (click)="onClick" [ngStyle]="{'color': 'red'}" [icon]="faTimes"></fa-icon>`
+
+Events are handled with round brackets
+
 ### Properties
 
 > A class property

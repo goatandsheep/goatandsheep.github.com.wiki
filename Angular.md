@@ -40,6 +40,8 @@ Events are handled with round brackets
 
 `@Output() event = new EventEmitter()`
 
+Bubbles events to parent component
+
 ### @Injectable
 
 > A class decorator that allows you to inject services

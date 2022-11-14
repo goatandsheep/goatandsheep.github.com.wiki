@@ -51,6 +51,14 @@ validation for inputs
 
 `checkPropTypes()`
 
+Useful for ensuring only specific prop values are allowed in components
+
+```javascript
+ComponentName.PropTypes = {
+  propName: PropTypes.string
+}
+```
+
 ## Hooks
 
 what do they do

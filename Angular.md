@@ -63,3 +63,5 @@ Similar to filters from AngularJS, but no `orderBy` nor `filter`
 `routerLink`
 
 `<router-outlet>`
+
+conditionally render features on some pages: `if (this.router.link === '/')`

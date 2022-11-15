@@ -28,7 +28,7 @@
 
 ## Built-in functions
 
-* `ngSubmit`
+* `ngSubmit`: no worries about blocking default form behaviour
 * `ngStyle`
 * `ngClass`
 * `ngModel`

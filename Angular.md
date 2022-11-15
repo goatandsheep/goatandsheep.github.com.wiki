@@ -26,6 +26,13 @@
 
 `{{ variable }}` prints a variable in HTML
 
+## Built-in functions
+
+* `ngSubmit`
+* `ngStyle`
+* `ngClass`
+* `ngModel`
+
 ## Components
 
 Putting square brackets around an attribute name, to the left of the equal sign (=), makes it the target of a property binding expression. You must declare a target binding property to be an input property. Otherwise, Angular rejects the binding and throws an error.
@@ -73,3 +80,7 @@ conditionally render features on some pages: `if (this.router.link === '/')`
 ## Observables
 
 `subscribe`
+
+## Forms
+
+To do the 2-way data binding, do `<input [(ngModel)]="variableName">`

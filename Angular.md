@@ -65,3 +65,7 @@ Similar to filters from AngularJS, but no `orderBy` nor `filter`
 `<router-outlet>`
 
 conditionally render features on some pages: `if (this.router.link === '/')`
+
+## Observables
+
+`subscribe`

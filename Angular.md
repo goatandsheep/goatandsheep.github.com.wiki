@@ -61,3 +61,5 @@ Similar to filters from AngularJS, but no `orderBy` nor `filter`
 ## Router
 
 `routerLink`
+
+`<router-outlet>`

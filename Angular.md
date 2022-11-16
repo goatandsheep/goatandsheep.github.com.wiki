@@ -45,6 +45,8 @@ Putting square brackets around an attribute name, to the left of the equal sign 
 
 Events are handled with round brackets
 
+`npx ng generate component components/newComponent`
+
 ### Properties
 
 > A class property
@@ -74,6 +76,8 @@ Similar to filters from AngularJS, but no `orderBy` nor `filter`
 must add it to your constructor
 
 `constructor(private uiService: UiService) {}`
+
+`npx ng generate service services/newService`
 
 ## Router
 

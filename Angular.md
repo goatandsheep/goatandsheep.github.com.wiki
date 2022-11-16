@@ -22,9 +22,13 @@
 
 > the declarations array contains a list of application components, pipes, and directives that belong to the module. A component must be declared in a module before other components can reference it
 
-## Data-binding
+## HTML Magic
 
-`{{ variable }}` prints a variable in HTML
+`{{ variable }}` prints a variable
+
+`*ngFor="let i of arr"`
+
+`*ngIf="bool"`: conditionally renders component
 
 ## Built-in functions
 

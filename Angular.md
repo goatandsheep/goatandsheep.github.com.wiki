@@ -67,7 +67,9 @@ Similar to filters from AngularJS, but no `orderBy` nor `filter`
 
 ## Services
 
-> coming soon
+must add it to your constructor
+
+`constructor(private uiService: UiService) {}`
 
 ## Router
 

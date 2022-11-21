@@ -22,7 +22,7 @@ IDEs:
           * Install the packages: `pip install -r requirements.txt`
 * [PyPI](https://pypi.python.org/pypi): Python package manager that makes stuff easier, installed with `pip install package`
    * Note: for some versions above version 3, you need pip3
-* [virtualenv](https://virtualenv.readthedocs.org/): creates a micro instance of python with its own pip packages, python version, etc. [here's a great doc explaining setup](https://docs.aws.amazon.com/lambda/latest/dg/lambda-python-how-to-create-deployment-package.html#python-package-venv)
+* [virtualenv](https://virtualenv.readthedocs.org/): creates a micro instance of python with its own pip packages, python version, etc. [here's a great doc explaining setup](https://docs.aws.amazon.com/lambda/latest/dg/python-package.html#python-package-update-venv)
 
 ## Packages
 

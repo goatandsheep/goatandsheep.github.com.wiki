@@ -24,6 +24,8 @@ IDEs:
    * Note: for some versions above version 3, you need pip3
 * [virtualenv](https://virtualenv.readthedocs.org/): creates a micro instance of python with its own pip packages, python version, etc. [here's a great doc explaining setup](https://docs.aws.amazon.com/lambda/latest/dg/python-package.html#python-package-update-venv)
 
+`python -m venv myvenv`
+
 ## Packages
 
 * [PILlow](https://python-pillow.github.io/): simple image processing library. It is the successor to Python Imaging Library (PIL), so **DON'T USE PIL**

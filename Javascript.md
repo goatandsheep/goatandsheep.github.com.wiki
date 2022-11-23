@@ -212,3 +212,7 @@ Cross-origin: fetch('url', { mode: 'no-cors'})
 ## filter
 
 `Array.from(new Set(xs)).filter(x => xs2.includes(x))`
+
+## Uploading large files
+
+https://api.video/blog/tutorials/uploading-large-files-with-javascript

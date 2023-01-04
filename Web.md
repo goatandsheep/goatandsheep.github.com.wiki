@@ -52,3 +52,7 @@ https://www.favicon-generator.org/
 
 * convert all types of quotes to one `str.replace(/[\u2018\u2019\u201B]/g, "'")` as iPhone uses smart quotes
 * if you want to prevent back button behaviour on iOS, use `onpageshow`
+
+## Accessibility
+
+Captions should be no longer than 35 characters per line for vertical video

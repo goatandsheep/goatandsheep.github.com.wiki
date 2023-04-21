@@ -98,6 +98,12 @@ When you try something but it doesn't quite work out, but you learn stuff on the
 3. Commit message (I usually just leave it how it is). `:q` for the vim noobs.
 4. Push
 
+### Pulling all subdirectories
+
+```bash
+for d in *; do pushd $d && git pull && popd; done
+```
+
 ## Stash
 
 If you've made some changes but need to go to a different branch briefly before you're ready to commit you can use git stash

@@ -12,3 +12,5 @@ These are some tips that will help you better communicate with your peers:
 * Think: what is a realistic goal within this week?
 * Make sure you create tickets in your issue tracker as soon as you learn about scope changes so people who depend on you can plan accordingly. For example, if you're doing UI development and designers add a feature to the mockup, don't wait to get to that topic. Write the tickets write away so back end developer know exactly what data you need
 * Bounce ideas for code changes with peers before you touch code
+* Question your draft code first thing in the morning
+* Question your team's approach even if it makes you look dumb but do it early on and make space to re-evaluate plans later

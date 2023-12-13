@@ -15,4 +15,5 @@ These are some tips that will help you better communicate with your peers:
 * Question your draft code first thing in the morning
 * Question your team's approach even if it makes you look dumb but do it early on and make space to re-evaluate plans later
 * If it's hard to get help from a team member, don't be afraid to approach your manager
+* When writing tickets, explain the context / problems you're solving / reason for creating the ticket
 * Do not take manager gaslighting personally https://www.youtube.com/watch?v=n4-cgczxGHM

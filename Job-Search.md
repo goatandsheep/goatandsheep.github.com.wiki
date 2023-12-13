@@ -22,3 +22,7 @@
 
 depends on the loads and parameters?
 Keep it simple!
+
+> What is a problem that you've faced and how did you solve it?
+
+Figure out this question before any interview. Choose a question that reflects the size of the role you're applying to.

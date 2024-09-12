@@ -15,3 +15,10 @@ The best hosting really depends on what you want.
 refer to a directory using the browser format URL
 
 `ngrok http file:///C:/Users/user/Documents/Projects/test-folder`
+
+## Nginx
+
+Can be used as a host virtualizer locally:
+
+* add `127.0.0.1        local.domain.name` to `/etc/hosts`
+* `sudo nginx -s reload`

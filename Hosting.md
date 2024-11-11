@@ -21,4 +21,5 @@ refer to a directory using the browser format URL
 Can be used as a host virtualizer locally:
 
 * add `127.0.0.1        local.domain.name` to `/etc/hosts`
-* `sudo nginx -s reload`
+* start: `sudo nginx`
+* reload: `sudo nginx -s reload`

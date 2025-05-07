@@ -26,3 +26,33 @@ Node Package Manager helps the community work together to build components of co
 ## NPM
 
 * Install: `npm install <package> --save`
+
+## Circular Dependencies
+
+This isn't always bad but sometimes it causes errors. When errors come up that are caused by circular dependencies, first use eslint-plugin-import library
+
+in your eslint config add:
+
+```
+{
+"extends": [
+		"plugin:import/errors",
+		"plugin:import/warnings",
+		"plugin:import/typescript",
+	],
+"rules": {
+		"import/no-cycle": ["error",
+		{
+			"maxDepth": 10,
+			"ignoreExternal": true
+		}],
+		"import/no-unresolved": "error",
+},
+	"settings": {
+		"import/extensions": [".js", ".jsx", ".ts", ".tsx"],
+		"import/parsers": {
+			"@typescript-eslint/parser": [".ts", ".tsx"]
+		}
+	},
+}
+```
